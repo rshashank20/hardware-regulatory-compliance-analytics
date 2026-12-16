@@ -1,0 +1,9 @@
+product_id,product_name,product_category,target_market,lifecycle_stage
+PRD-01,Rack Server RS-2400,Server,EU / Global,Active
+PRD-02,Rack Server RS-4800,Server,EU / Global,Active
+PRD-03,Network Switch NS-960,Networking Equipment,EU / Global,Active
+PRD-04,Network Router NR-720,Networking Equipment,EU / Global,New Product Introduction
+PRD-05,Storage Array SA-1200,Storage Equipment,EU / Global,Active
+PRD-06,Power Supply Unit PSU-800,Power Supply,EU / Global,Mature
+PRD-07,Edge Computing Unit EC-300,Computer Hardware,EU / Global,New Product Introduction
+PRD-08,Workstation WS-550,Computer Hardware,EU / Global,Active

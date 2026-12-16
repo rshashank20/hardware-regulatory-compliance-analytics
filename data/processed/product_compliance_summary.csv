@@ -1,0 +1,9 @@
+product_id,product_name,product_category,target_market,lifecycle_stage,product_review_status,components_in_bom,flagged_components,components_requiring_review
+PRD-01,Rack Server RS-2400,Server,EU / Global,Active,Potential Non-Compliance,35,30,30
+PRD-02,Rack Server RS-4800,Server,EU / Global,Active,Potential Non-Compliance,33,26,29
+PRD-03,Network Switch NS-960,Networking Equipment,EU / Global,Active,Potential Non-Compliance,30,26,28
+PRD-04,Network Router NR-720,Networking Equipment,EU / Global,New Product Introduction,Potential Non-Compliance,33,28,32
+PRD-05,Storage Array SA-1200,Storage Equipment,EU / Global,Active,Potential Non-Compliance,35,27,33
+PRD-06,Power Supply Unit PSU-800,Power Supply,EU / Global,Mature,Potential Non-Compliance,33,26,28
+PRD-07,Edge Computing Unit EC-300,Computer Hardware,EU / Global,New Product Introduction,Potential Non-Compliance,36,31,33
+PRD-08,Workstation WS-550,Computer Hardware,EU / Global,Active,Potential Non-Compliance,39,34,36

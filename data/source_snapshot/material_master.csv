@@ -1,0 +1,301 @@
+material_id,component_id,material_name,material_type
+MAT-0001,CMP-0001,PCB laminate,Ceramic
+MAT-0002,CMP-0001,solder mask,Plastic / Polymer
+MAT-0003,CMP-0002,silicon die package,Glass
+MAT-0004,CMP-0002,moulding compound,Composite
+MAT-0005,CMP-0003,copper alloy contact,Composite
+MAT-0006,CMP-0003,PBT housing,Ceramic
+MAT-0007,CMP-0004,PVC insulation,Composite
+MAT-0008,CMP-0004,copper conductor,Metal
+MAT-0009,CMP-0005,aluminium heatsink,Composite
+MAT-0010,CMP-0005,electrolytic capacitor film,Composite
+MAT-0011,CMP-0006,ceramic dielectric,Plastic / Polymer
+MAT-0012,CMP-0006,nickel electrode,Metal
+MAT-0013,CMP-0007,ceramic substrate,Composite
+MAT-0014,CMP-0007,resistive film,Ceramic
+MAT-0015,CMP-0008,ferrite core,Composite
+MAT-0016,CMP-0008,copper winding,Metal
+MAT-0017,CMP-0009,ABS fan housing,Electronic Assembly
+MAT-0018,CMP-0009,steel shaft,Composite
+MAT-0019,CMP-0010,galvanised steel sheet,Ceramic
+MAT-0020,CMP-0010,powder-coat paint,Ceramic
+MAT-0021,CMP-0011,NAND package compound,Glass
+MAT-0022,CMP-0011,aluminium casing,Ceramic
+MAT-0023,CMP-0012,glass substrate,Electronic Assembly
+MAT-0024,CMP-0012,plastic bezel,Composite
+MAT-0025,CMP-0013,lithium cell casing,Composite
+MAT-0026,CMP-0013,PVC shrink sleeve,Ceramic
+MAT-0027,CMP-0014,brass contact,Electronic Assembly
+MAT-0028,CMP-0014,polycarbonate housing,Metal
+MAT-0029,CMP-0015,copper winding,Plastic / Polymer
+MAT-0030,CMP-0015,ferrite core,Plastic / Polymer
+MAT-0031,CMP-0016,PCB laminate,Metal
+MAT-0032,CMP-0016,solder mask,Composite
+MAT-0033,CMP-0017,silicon die package,Ceramic
+MAT-0034,CMP-0017,moulding compound,Metal
+MAT-0035,CMP-0018,copper alloy contact,Plastic / Polymer
+MAT-0036,CMP-0018,PBT housing,Ceramic
+MAT-0037,CMP-0019,PVC insulation,Metal
+MAT-0038,CMP-0019,copper conductor,Plastic / Polymer
+MAT-0039,CMP-0020,aluminium heatsink,Composite
+MAT-0040,CMP-0020,electrolytic capacitor film,Metal
+MAT-0041,CMP-0021,ceramic dielectric,Composite
+MAT-0042,CMP-0021,nickel electrode,Composite
+MAT-0043,CMP-0022,ceramic substrate,Glass
+MAT-0044,CMP-0022,resistive film,Ceramic
+MAT-0045,CMP-0023,ferrite core,Electronic Assembly
+MAT-0046,CMP-0023,copper winding,Composite
+MAT-0047,CMP-0024,ABS fan housing,Electronic Assembly
+MAT-0048,CMP-0024,steel shaft,Metal
+MAT-0049,CMP-0025,galvanised steel sheet,Glass
+MAT-0050,CMP-0025,powder-coat paint,Plastic / Polymer
+MAT-0051,CMP-0026,NAND package compound,Metal
+MAT-0052,CMP-0026,aluminium casing,Metal
+MAT-0053,CMP-0027,glass substrate,Metal
+MAT-0054,CMP-0027,plastic bezel,Metal
+MAT-0055,CMP-0028,lithium cell casing,Metal
+MAT-0056,CMP-0028,PVC shrink sleeve,Ceramic
+MAT-0057,CMP-0029,brass contact,Composite
+MAT-0058,CMP-0029,polycarbonate housing,Composite
+MAT-0059,CMP-0030,copper winding,Composite
+MAT-0060,CMP-0030,ferrite core,Metal
+MAT-0061,CMP-0031,PCB laminate,Composite
+MAT-0062,CMP-0031,solder mask,Metal
+MAT-0063,CMP-0032,silicon die package,Plastic / Polymer
+MAT-0064,CMP-0032,moulding compound,Plastic / Polymer
+MAT-0065,CMP-0033,copper alloy contact,Glass
+MAT-0066,CMP-0033,PBT housing,Plastic / Polymer
+MAT-0067,CMP-0034,PVC insulation,Electronic Assembly
+MAT-0068,CMP-0034,copper conductor,Composite
+MAT-0069,CMP-0035,aluminium heatsink,Glass
+MAT-0070,CMP-0035,electrolytic capacitor film,Composite
+MAT-0071,CMP-0036,ceramic dielectric,Plastic / Polymer
+MAT-0072,CMP-0036,nickel electrode,Ceramic
+MAT-0073,CMP-0037,ceramic substrate,Glass
+MAT-0074,CMP-0037,resistive film,Composite
+MAT-0075,CMP-0038,ferrite core,Glass
+MAT-0076,CMP-0038,copper winding,Plastic / Polymer
+MAT-0077,CMP-0039,ABS fan housing,Metal
+MAT-0078,CMP-0039,steel shaft,Composite
+MAT-0079,CMP-0040,galvanised steel sheet,Metal
+MAT-0080,CMP-0040,powder-coat paint,Metal
+MAT-0081,CMP-0041,NAND package compound,Glass
+MAT-0082,CMP-0041,aluminium casing,Composite
+MAT-0083,CMP-0042,glass substrate,Metal
+MAT-0084,CMP-0042,plastic bezel,Composite
+MAT-0085,CMP-0043,lithium cell casing,Ceramic
+MAT-0086,CMP-0043,PVC shrink sleeve,Ceramic
+MAT-0087,CMP-0044,brass contact,Glass
+MAT-0088,CMP-0044,polycarbonate housing,Metal
+MAT-0089,CMP-0045,copper winding,Electronic Assembly
+MAT-0090,CMP-0045,ferrite core,Ceramic
+MAT-0091,CMP-0046,PCB laminate,Plastic / Polymer
+MAT-0092,CMP-0046,solder mask,Plastic / Polymer
+MAT-0093,CMP-0047,silicon die package,Metal
+MAT-0094,CMP-0047,moulding compound,Composite
+MAT-0095,CMP-0048,copper alloy contact,Glass
+MAT-0096,CMP-0048,PBT housing,Composite
+MAT-0097,CMP-0049,PVC insulation,Metal
+MAT-0098,CMP-0049,copper conductor,Plastic / Polymer
+MAT-0099,CMP-0050,aluminium heatsink,Metal
+MAT-0100,CMP-0050,electrolytic capacitor film,Ceramic
+MAT-0101,CMP-0051,ceramic dielectric,Glass
+MAT-0102,CMP-0051,nickel electrode,Metal
+MAT-0103,CMP-0052,ceramic substrate,Composite
+MAT-0104,CMP-0052,resistive film,Ceramic
+MAT-0105,CMP-0053,ferrite core,Electronic Assembly
+MAT-0106,CMP-0053,copper winding,Ceramic
+MAT-0107,CMP-0054,ABS fan housing,Plastic / Polymer
+MAT-0108,CMP-0054,steel shaft,Metal
+MAT-0109,CMP-0055,galvanised steel sheet,Glass
+MAT-0110,CMP-0055,powder-coat paint,Composite
+MAT-0111,CMP-0056,NAND package compound,Ceramic
+MAT-0112,CMP-0056,aluminium casing,Ceramic
+MAT-0113,CMP-0057,glass substrate,Glass
+MAT-0114,CMP-0057,plastic bezel,Plastic / Polymer
+MAT-0115,CMP-0058,lithium cell casing,Metal
+MAT-0116,CMP-0058,PVC shrink sleeve,Metal
+MAT-0117,CMP-0059,brass contact,Ceramic
+MAT-0118,CMP-0059,polycarbonate housing,Composite
+MAT-0119,CMP-0060,copper winding,Ceramic
+MAT-0120,CMP-0060,ferrite core,Metal
+MAT-0121,CMP-0061,PCB laminate,Ceramic
+MAT-0122,CMP-0061,solder mask,Plastic / Polymer
+MAT-0123,CMP-0062,silicon die package,Composite
+MAT-0124,CMP-0062,moulding compound,Metal
+MAT-0125,CMP-0063,copper alloy contact,Electronic Assembly
+MAT-0126,CMP-0063,PBT housing,Metal
+MAT-0127,CMP-0064,PVC insulation,Metal
+MAT-0128,CMP-0064,copper conductor,Ceramic
+MAT-0129,CMP-0065,aluminium heatsink,Ceramic
+MAT-0130,CMP-0065,electrolytic capacitor film,Plastic / Polymer
+MAT-0131,CMP-0066,ceramic dielectric,Plastic / Polymer
+MAT-0132,CMP-0066,nickel electrode,Plastic / Polymer
+MAT-0133,CMP-0067,ceramic substrate,Glass
+MAT-0134,CMP-0067,resistive film,Plastic / Polymer
+MAT-0135,CMP-0068,ferrite core,Metal
+MAT-0136,CMP-0068,copper winding,Metal
+MAT-0137,CMP-0069,ABS fan housing,Metal
+MAT-0138,CMP-0069,steel shaft,Plastic / Polymer
+MAT-0139,CMP-0070,galvanised steel sheet,Plastic / Polymer
+MAT-0140,CMP-0070,powder-coat paint,Plastic / Polymer
+MAT-0141,CMP-0071,NAND package compound,Composite
+MAT-0142,CMP-0071,aluminium casing,Plastic / Polymer
+MAT-0143,CMP-0072,glass substrate,Plastic / Polymer
+MAT-0144,CMP-0072,plastic bezel,Ceramic
+MAT-0145,CMP-0073,lithium cell casing,Composite
+MAT-0146,CMP-0073,PVC shrink sleeve,Plastic / Polymer
+MAT-0147,CMP-0074,brass contact,Ceramic
+MAT-0148,CMP-0074,polycarbonate housing,Metal
+MAT-0149,CMP-0075,copper winding,Ceramic
+MAT-0150,CMP-0075,ferrite core,Ceramic
+MAT-0151,CMP-0076,PCB laminate,Ceramic
+MAT-0152,CMP-0076,solder mask,Plastic / Polymer
+MAT-0153,CMP-0077,silicon die package,Composite
+MAT-0154,CMP-0077,moulding compound,Plastic / Polymer
+MAT-0155,CMP-0078,copper alloy contact,Plastic / Polymer
+MAT-0156,CMP-0078,PBT housing,Ceramic
+MAT-0157,CMP-0079,PVC insulation,Metal
+MAT-0158,CMP-0079,copper conductor,Plastic / Polymer
+MAT-0159,CMP-0080,aluminium heatsink,Electronic Assembly
+MAT-0160,CMP-0080,electrolytic capacitor film,Metal
+MAT-0161,CMP-0081,ceramic dielectric,Plastic / Polymer
+MAT-0162,CMP-0081,nickel electrode,Metal
+MAT-0163,CMP-0082,ceramic substrate,Glass
+MAT-0164,CMP-0082,resistive film,Plastic / Polymer
+MAT-0165,CMP-0083,ferrite core,Ceramic
+MAT-0166,CMP-0083,copper winding,Metal
+MAT-0167,CMP-0084,ABS fan housing,Plastic / Polymer
+MAT-0168,CMP-0084,steel shaft,Ceramic
+MAT-0169,CMP-0085,galvanised steel sheet,Ceramic
+MAT-0170,CMP-0085,powder-coat paint,Plastic / Polymer
+MAT-0171,CMP-0086,NAND package compound,Ceramic
+MAT-0172,CMP-0086,aluminium casing,Ceramic
+MAT-0173,CMP-0087,glass substrate,Ceramic
+MAT-0174,CMP-0087,plastic bezel,Metal
+MAT-0175,CMP-0088,lithium cell casing,Plastic / Polymer
+MAT-0176,CMP-0088,PVC shrink sleeve,Plastic / Polymer
+MAT-0177,CMP-0089,brass contact,Metal
+MAT-0178,CMP-0089,polycarbonate housing,Ceramic
+MAT-0179,CMP-0090,copper winding,Glass
+MAT-0180,CMP-0090,ferrite core,Metal
+MAT-0181,CMP-0091,PCB laminate,Composite
+MAT-0182,CMP-0091,solder mask,Plastic / Polymer
+MAT-0183,CMP-0092,silicon die package,Metal
+MAT-0184,CMP-0092,moulding compound,Composite
+MAT-0185,CMP-0093,copper alloy contact,Electronic Assembly
+MAT-0186,CMP-0093,PBT housing,Metal
+MAT-0187,CMP-0094,PVC insulation,Ceramic
+MAT-0188,CMP-0094,copper conductor,Metal
+MAT-0189,CMP-0095,aluminium heatsink,Composite
+MAT-0190,CMP-0095,electrolytic capacitor film,Composite
+MAT-0191,CMP-0096,ceramic dielectric,Ceramic
+MAT-0192,CMP-0096,nickel electrode,Composite
+MAT-0193,CMP-0097,ceramic substrate,Glass
+MAT-0194,CMP-0097,resistive film,Ceramic
+MAT-0195,CMP-0098,ferrite core,Glass
+MAT-0196,CMP-0098,copper winding,Metal
+MAT-0197,CMP-0099,ABS fan housing,Plastic / Polymer
+MAT-0198,CMP-0099,steel shaft,Composite
+MAT-0199,CMP-0100,galvanised steel sheet,Metal
+MAT-0200,CMP-0100,powder-coat paint,Plastic / Polymer
+MAT-0201,CMP-0101,NAND package compound,Composite
+MAT-0202,CMP-0101,aluminium casing,Metal
+MAT-0203,CMP-0102,glass substrate,Electronic Assembly
+MAT-0204,CMP-0102,plastic bezel,Ceramic
+MAT-0205,CMP-0103,lithium cell casing,Plastic / Polymer
+MAT-0206,CMP-0103,PVC shrink sleeve,Composite
+MAT-0207,CMP-0104,brass contact,Electronic Assembly
+MAT-0208,CMP-0104,polycarbonate housing,Metal
+MAT-0209,CMP-0105,copper winding,Plastic / Polymer
+MAT-0210,CMP-0105,ferrite core,Metal
+MAT-0211,CMP-0106,PCB laminate,Plastic / Polymer
+MAT-0212,CMP-0106,solder mask,Composite
+MAT-0213,CMP-0107,silicon die package,Composite
+MAT-0214,CMP-0107,moulding compound,Composite
+MAT-0215,CMP-0108,copper alloy contact,Electronic Assembly
+MAT-0216,CMP-0108,PBT housing,Composite
+MAT-0217,CMP-0109,PVC insulation,Glass
+MAT-0218,CMP-0109,copper conductor,Metal
+MAT-0219,CMP-0110,aluminium heatsink,Metal
+MAT-0220,CMP-0110,electrolytic capacitor film,Composite
+MAT-0221,CMP-0111,ceramic dielectric,Glass
+MAT-0222,CMP-0111,nickel electrode,Composite
+MAT-0223,CMP-0112,ceramic substrate,Composite
+MAT-0224,CMP-0112,resistive film,Metal
+MAT-0225,CMP-0113,ferrite core,Glass
+MAT-0226,CMP-0113,copper winding,Metal
+MAT-0227,CMP-0114,ABS fan housing,Composite
+MAT-0228,CMP-0114,steel shaft,Ceramic
+MAT-0229,CMP-0115,galvanised steel sheet,Composite
+MAT-0230,CMP-0115,powder-coat paint,Plastic / Polymer
+MAT-0231,CMP-0116,NAND package compound,Composite
+MAT-0232,CMP-0116,aluminium casing,Metal
+MAT-0233,CMP-0117,glass substrate,Glass
+MAT-0234,CMP-0117,plastic bezel,Plastic / Polymer
+MAT-0235,CMP-0118,lithium cell casing,Ceramic
+MAT-0236,CMP-0118,PVC shrink sleeve,Ceramic
+MAT-0237,CMP-0119,brass contact,Plastic / Polymer
+MAT-0238,CMP-0119,polycarbonate housing,Ceramic
+MAT-0239,CMP-0120,copper winding,Plastic / Polymer
+MAT-0240,CMP-0120,ferrite core,Composite
+MAT-0241,CMP-0121,PCB laminate,Metal
+MAT-0242,CMP-0121,solder mask,Ceramic
+MAT-0243,CMP-0122,silicon die package,Plastic / Polymer
+MAT-0244,CMP-0122,moulding compound,Composite
+MAT-0245,CMP-0123,copper alloy contact,Ceramic
+MAT-0246,CMP-0123,PBT housing,Composite
+MAT-0247,CMP-0124,PVC insulation,Glass
+MAT-0248,CMP-0124,copper conductor,Metal
+MAT-0249,CMP-0125,aluminium heatsink,Metal
+MAT-0250,CMP-0125,electrolytic capacitor film,Metal
+MAT-0251,CMP-0126,ceramic dielectric,Glass
+MAT-0252,CMP-0126,nickel electrode,Plastic / Polymer
+MAT-0253,CMP-0127,ceramic substrate,Glass
+MAT-0254,CMP-0127,resistive film,Composite
+MAT-0255,CMP-0128,ferrite core,Composite
+MAT-0256,CMP-0128,copper winding,Composite
+MAT-0257,CMP-0129,ABS fan housing,Plastic / Polymer
+MAT-0258,CMP-0129,steel shaft,Plastic / Polymer
+MAT-0259,CMP-0130,galvanised steel sheet,Metal
+MAT-0260,CMP-0130,powder-coat paint,Composite
+MAT-0261,CMP-0131,NAND package compound,Electronic Assembly
+MAT-0262,CMP-0131,aluminium casing,Ceramic
+MAT-0263,CMP-0132,glass substrate,Composite
+MAT-0264,CMP-0132,plastic bezel,Composite
+MAT-0265,CMP-0133,lithium cell casing,Composite
+MAT-0266,CMP-0133,PVC shrink sleeve,Composite
+MAT-0267,CMP-0134,brass contact,Plastic / Polymer
+MAT-0268,CMP-0134,polycarbonate housing,Composite
+MAT-0269,CMP-0135,copper winding,Glass
+MAT-0270,CMP-0135,ferrite core,Metal
+MAT-0271,CMP-0136,PCB laminate,Glass
+MAT-0272,CMP-0136,solder mask,Ceramic
+MAT-0273,CMP-0137,silicon die package,Ceramic
+MAT-0274,CMP-0137,moulding compound,Composite
+MAT-0275,CMP-0138,copper alloy contact,Composite
+MAT-0276,CMP-0138,PBT housing,Ceramic
+MAT-0277,CMP-0139,PVC insulation,Electronic Assembly
+MAT-0278,CMP-0139,copper conductor,Ceramic
+MAT-0279,CMP-0140,aluminium heatsink,Metal
+MAT-0280,CMP-0140,electrolytic capacitor film,Ceramic
+MAT-0281,CMP-0141,ceramic dielectric,Composite
+MAT-0282,CMP-0141,nickel electrode,Plastic / Polymer
+MAT-0283,CMP-0142,ceramic substrate,Metal
+MAT-0284,CMP-0142,resistive film,Composite
+MAT-0285,CMP-0143,ferrite core,Ceramic
+MAT-0286,CMP-0143,copper winding,Metal
+MAT-0287,CMP-0144,ABS fan housing,Electronic Assembly
+MAT-0288,CMP-0144,steel shaft,Metal
+MAT-0289,CMP-0145,galvanised steel sheet,Ceramic
+MAT-0290,CMP-0145,powder-coat paint,Metal
+MAT-0291,CMP-0146,NAND package compound,Composite
+MAT-0292,CMP-0146,aluminium casing,Metal
+MAT-0293,CMP-0147,glass substrate,Electronic Assembly
+MAT-0294,CMP-0147,plastic bezel,Composite
+MAT-0295,CMP-0148,lithium cell casing,Plastic / Polymer
+MAT-0296,CMP-0148,PVC shrink sleeve,Metal
+MAT-0297,CMP-0149,brass contact,Composite
+MAT-0298,CMP-0149,polycarbonate housing,Ceramic
+MAT-0299,CMP-0150,copper winding,Metal
+MAT-0300,CMP-0150,ferrite core,Plastic / Polymer

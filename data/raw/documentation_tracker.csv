@@ -1,0 +1,301 @@
+document_id,supplier_id,component_id,document_type,issue_date,review_date,document_status,verification_status,missing_information,document_readiness
+DOC-0001,SUP-023,CMP-0001,Supplier RoHS Declaration,2026-06-23,2028-06-22,Valid,Verified,,Ready
+DOC-0002,SUP-023,CMP-0001,Material Declaration / Test Report,2025-07-24,2027-07-24,Valid,Verified,,Ready
+DOC-0003,SUP-021,CMP-0002,Supplier RoHS Declaration,2025-09-16,2027-09-16,Valid,Verified,,Ready
+DOC-0004,SUP-021,CMP-0002,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0005,SUP-024,CMP-0003,Supplier RoHS Declaration,2025-01-21,2027-01-21,Valid,Verified,,Ready
+DOC-0006,SUP-024,CMP-0003,Material Declaration / Test Report,2025-07-28,2027-07-28,Valid,Verified,,Ready
+DOC-0007,SUP-014,CMP-0004,Supplier RoHS Declaration,2025-11-23,2027-11-23,Valid,Verified,,Ready
+DOC-0008,SUP-014,CMP-0004,Material Declaration / Test Report,2026-07-10,2028-07-09,Valid,Verified,,Ready
+DOC-0009,SUP-005,CMP-0005,Supplier RoHS Declaration,2025-05-06,2027-05-06,Valid,Verified,,Ready
+DOC-0010,SUP-005,CMP-0005,Material Declaration / Test Report,2026-08-12,2028-08-11,Valid,Verified,,Ready
+DOC-0011,SUP-004,CMP-0006,Supplier RoHS Declaration,2025-03-07,2027-03-07,Valid,Verified,,Ready
+DOC-0012,SUP-004,CMP-0006,Material Declaration / Test Report,2025-02-10,2027-02-10,Valid,Verified,,Ready
+DOC-0013,SUP-014,CMP-0007,Supplier RoHS Declaration,2026-09-13,2028-09-12,Valid,Verified,,Ready
+DOC-0014,SUP-014,CMP-0007,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0015,SUP-015,CMP-0008,Supplier RoHS Declaration,2025-07-18,2027-07-18,Valid,Verified,,Ready
+DOC-0016,SUP-015,CMP-0008,Material Declaration / Test Report,2025-10-19,2027-10-19,Valid,Verified,,Ready
+DOC-0017,SUP-001,CMP-0009,Supplier RoHS Declaration,2026-01-02,2028-01-02,Valid,Verified,,Ready
+DOC-0018,SUP-001,CMP-0009,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0019,SUP-018,CMP-0010,Supplier RoHS Declaration,2026-01-05,2028-01-05,Valid,Verified,,Ready
+DOC-0020,SUP-018,CMP-0010,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0021,SUP-010,CMP-0011,Supplier RoHS Declaration,2025-01-19,2027-01-19,Valid,Verified,,Ready
+DOC-0022,SUP-010,CMP-0011,Material Declaration / Test Report,2023-10-24,2025-10-23,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0023,SUP-024,CMP-0012,Supplier RoHS Declaration,2026-02-20,2028-02-20,Valid,Verified,,Ready
+DOC-0024,SUP-024,CMP-0012,Material Declaration / Test Report,2026-06-25,2028-06-24,Valid,Verified,,Ready
+DOC-0025,SUP-006,CMP-0013,Supplier RoHS Declaration,2025-08-17,2027-08-17,Valid,Pending Verification,,Pending Verification
+DOC-0026,SUP-006,CMP-0013,Material Declaration / Test Report,2025-07-20,2027-07-20,Valid,Verified,,Ready
+DOC-0027,SUP-010,CMP-0014,Supplier RoHS Declaration,2025-05-14,2027-05-14,Valid,Verified,,Ready
+DOC-0028,SUP-010,CMP-0014,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0029,SUP-012,CMP-0015,Supplier RoHS Declaration,2026-09-23,2028-09-22,Valid,Verified,,Ready
+DOC-0030,SUP-012,CMP-0015,Material Declaration / Test Report,2025-01-17,2027-01-17,Valid,Verified,,Ready
+DOC-0031,SUP-017,CMP-0016,Supplier RoHS Declaration,2025-05-26,2027-05-26,Valid,Pending Verification,,Pending Verification
+DOC-0032,SUP-017,CMP-0016,Material Declaration / Test Report,2025-01-18,2027-01-18,Valid,Verified,,Ready
+DOC-0033,SUP-004,CMP-0017,Supplier RoHS Declaration,2026-10-10,2028-10-09,Valid,Verified,,Ready
+DOC-0034,SUP-004,CMP-0017,Material Declaration / Test Report,2025-01-02,2027-01-02,Valid,Verified,,Ready
+DOC-0035,SUP-010,CMP-0018,Supplier RoHS Declaration,2024-03-25,2026-03-25,Review Overdue,Pending Verification,Review date passed (24-month internal review policy),Review Overdue
+DOC-0036,SUP-010,CMP-0018,Material Declaration / Test Report,2025-03-27,2027-03-27,Valid,Verified,,Ready
+DOC-0037,SUP-003,CMP-0019,Supplier RoHS Declaration,2025-05-24,2027-05-24,Valid,Verified,,Ready
+DOC-0038,SUP-003,CMP-0019,Material Declaration / Test Report,2026-09-12,2028-09-11,Valid,Verified,,Ready
+DOC-0039,SUP-025,CMP-0020,Supplier RoHS Declaration,2025-08-11,2027-08-11,Valid,Verified,,Ready
+DOC-0040,SUP-025,CMP-0020,Material Declaration / Test Report,2026-04-25,2028-04-24,Valid,Verified,,Ready
+DOC-0041,SUP-016,CMP-0021,Supplier RoHS Declaration,2025-02-20,2027-02-20,Valid,Verified,,Ready
+DOC-0042,SUP-016,CMP-0021,Material Declaration / Test Report,2026-01-14,2028-01-14,Valid,Verified,,Ready
+DOC-0043,SUP-020,CMP-0022,Supplier RoHS Declaration,2026-10-13,2028-10-12,Valid,Verified,,Ready
+DOC-0044,SUP-020,CMP-0022,Material Declaration / Test Report,2026-01-24,2028-01-24,Valid,Verified,,Ready
+DOC-0045,SUP-025,CMP-0023,Supplier RoHS Declaration,2025-01-20,2027-01-20,Valid,Verified,,Ready
+DOC-0046,SUP-025,CMP-0023,Material Declaration / Test Report,2026-10-14,2028-10-13,Valid,Verified,,Ready
+DOC-0047,SUP-013,CMP-0024,Supplier RoHS Declaration,2025-02-13,2027-02-13,Valid,Verified,,Ready
+DOC-0048,SUP-013,CMP-0024,Material Declaration / Test Report,2025-07-18,2027-07-18,Valid,Verified,,Ready
+DOC-0049,SUP-017,CMP-0025,Supplier RoHS Declaration,2025-11-30,2027-11-30,Valid,Verified,,Ready
+DOC-0050,SUP-017,CMP-0025,Material Declaration / Test Report,2025-04-09,2027-04-09,Valid,Verified,,Ready
+DOC-0051,SUP-011,CMP-0026,Supplier RoHS Declaration,2025-11-12,2027-11-12,Valid,Verified,,Ready
+DOC-0052,SUP-011,CMP-0026,Material Declaration / Test Report,2025-06-09,2027-06-09,Valid,Verified,,Ready
+DOC-0053,SUP-008,CMP-0027,Supplier RoHS Declaration,2025-09-28,2027-09-28,Valid,Verified,,Ready
+DOC-0054,SUP-008,CMP-0027,Material Declaration / Test Report,2023-08-23,2025-08-22,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0055,SUP-008,CMP-0028,Supplier RoHS Declaration,2025-06-21,2027-06-21,Valid,Verified,,Ready
+DOC-0056,SUP-008,CMP-0028,Material Declaration / Test Report,2026-04-03,2028-04-02,Valid,Verified,,Ready
+DOC-0057,SUP-003,CMP-0029,Supplier RoHS Declaration,2025-12-25,2027-12-25,Valid,Verified,,Ready
+DOC-0058,SUP-003,CMP-0029,Material Declaration / Test Report,2025-07-11,2027-07-11,Valid,Verified,,Ready
+DOC-0059,SUP-007,CMP-0030,Supplier RoHS Declaration,2026-05-15,2028-05-14,Valid,Verified,,Ready
+DOC-0060,SUP-007,CMP-0030,Material Declaration / Test Report,2025-09-02,2027-09-02,Valid,Pending Verification,,Pending Verification
+DOC-0061,SUP-019,CMP-0031,Supplier RoHS Declaration,2024-06-09,2026-06-09,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0062,SUP-019,CMP-0031,Material Declaration / Test Report,2026-03-06,2028-03-05,Valid,Verified,,Ready
+DOC-0063,SUP-014,CMP-0032,Supplier RoHS Declaration,2025-10-10,2027-10-10,Valid,Verified,,Ready
+DOC-0064,SUP-014,CMP-0032,Material Declaration / Test Report,2026-07-25,2028-07-24,Valid,Verified,,Ready
+DOC-0065,SUP-012,CMP-0033,Supplier RoHS Declaration,2026-07-11,2028-07-10,Valid,Verified,,Ready
+DOC-0066,SUP-012,CMP-0033,Material Declaration / Test Report,2024-08-12,2026-08-12,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0067,SUP-002,CMP-0034,Supplier RoHS Declaration,2025-09-17,2027-09-17,Valid,Verified,,Ready
+DOC-0068,SUP-002,CMP-0034,Material Declaration / Test Report,2026-03-24,2028-03-23,Valid,Verified,,Ready
+DOC-0069,SUP-002,CMP-0035,Supplier RoHS Declaration,2025-12-09,2027-12-09,Valid,Verified,,Ready
+DOC-0070,SUP-002,CMP-0035,Material Declaration / Test Report,2025-01-22,2027-01-22,Valid,Verified,,Ready
+DOC-0071,SUP-004,CMP-0036,Supplier RoHS Declaration,2025-05-02,2027-05-02,Valid,Verified,,Ready
+DOC-0072,SUP-004,CMP-0036,Material Declaration / Test Report,2025-09-14,2027-09-14,Valid,Verified,,Ready
+DOC-0073,SUP-005,CMP-0037,Supplier RoHS Declaration,2025-07-29,2027-07-29,Valid,Verified,,Ready
+DOC-0074,SUP-005,CMP-0037,Material Declaration / Test Report,2025-09-18,2027-09-18,Valid,Verified,,Ready
+DOC-0075,SUP-003,CMP-0038,Supplier RoHS Declaration,2025-11-24,2027-11-24,Valid,Verified,,Ready
+DOC-0076,SUP-003,CMP-0038,Material Declaration / Test Report,2026-07-24,2028-07-23,Valid,Verified,,Ready
+DOC-0077,SUP-004,CMP-0039,Supplier RoHS Declaration,2025-08-30,2027-08-30,Valid,Verified,,Ready
+DOC-0078,SUP-004,CMP-0039,Material Declaration / Test Report,2025-02-06,2027-02-06,Valid,Verified,,Ready
+DOC-0079,SUP-001,CMP-0040,Supplier RoHS Declaration,2025-06-04,2027-06-04,Valid,Pending Verification,,Pending Verification
+DOC-0080,SUP-001,CMP-0040,Material Declaration / Test Report,2025-09-09,2027-09-09,Valid,Pending Verification,,Pending Verification
+DOC-0081,SUP-006,CMP-0041,Supplier RoHS Declaration,2026-02-19,2028-02-19,Valid,Verified,,Ready
+DOC-0082,SUP-006,CMP-0041,Material Declaration / Test Report,2026-07-31,2028-07-30,Valid,Pending Verification,,Pending Verification
+DOC-0083,SUP-013,CMP-0042,Supplier RoHS Declaration,2023-12-30,2025-12-29,Review Overdue,Pending Verification,Review date passed (24-month internal review policy),Review Overdue
+DOC-0084,SUP-013,CMP-0042,Material Declaration / Test Report,2025-04-15,2027-04-15,Valid,Verified,,Ready
+DOC-0085,SUP-013,CMP-0043,Supplier RoHS Declaration,2026-05-20,2028-05-19,Valid,Verified,,Ready
+DOC-0086,SUP-013,CMP-0043,Material Declaration / Test Report,2026-03-01,2028-02-29,Valid,Verified,,Ready
+DOC-0087,SUP-010,CMP-0044,Supplier RoHS Declaration,2026-04-11,2028-04-10,Valid,Verified,,Ready
+DOC-0088,SUP-010,CMP-0044,Material Declaration / Test Report,2026-10-01,2028-09-30,Valid,Verified,,Ready
+DOC-0089,SUP-018,CMP-0045,Supplier RoHS Declaration,2026-02-24,2028-02-24,Valid,Verified,,Ready
+DOC-0090,SUP-018,CMP-0045,Material Declaration / Test Report,2026-02-27,2028-02-27,Valid,Verified,,Ready
+DOC-0091,SUP-010,CMP-0046,Supplier RoHS Declaration,2025-06-07,2027-06-07,Valid,Verified,,Ready
+DOC-0092,SUP-010,CMP-0046,Material Declaration / Test Report,2025-11-27,2027-11-27,Valid,Pending Verification,,Pending Verification
+DOC-0093,SUP-018,CMP-0047,Supplier RoHS Declaration,2026-02-24,2028-02-24,Valid,Verified,,Ready
+DOC-0094,SUP-018,CMP-0047,Material Declaration / Test Report,2026-10-25,2028-10-24,Valid,Verified,,Ready
+DOC-0095,SUP-019,CMP-0048,Supplier RoHS Declaration,2025-09-11,2027-09-11,Valid,Pending Verification,,Pending Verification
+DOC-0096,SUP-019,CMP-0048,Material Declaration / Test Report,2025-10-03,2027-10-03,Valid,Verified,,Ready
+DOC-0097,SUP-006,CMP-0049,Supplier RoHS Declaration,2026-02-08,2028-02-08,Valid,Pending Verification,,Pending Verification
+DOC-0098,SUP-006,CMP-0049,Material Declaration / Test Report,2025-02-18,2027-02-18,Valid,Verified,,Ready
+DOC-0099,SUP-006,CMP-0050,Supplier RoHS Declaration,2026-10-08,2028-10-07,Valid,Verified,,Ready
+DOC-0100,SUP-006,CMP-0050,Material Declaration / Test Report,2026-09-01,2028-08-31,Valid,Verified,,Ready
+DOC-0101,SUP-008,CMP-0051,Supplier RoHS Declaration,2026-09-22,2028-09-21,Valid,Verified,,Ready
+DOC-0102,SUP-008,CMP-0051,Material Declaration / Test Report,2025-05-27,2027-05-27,Valid,Verified,,Ready
+DOC-0103,SUP-008,CMP-0052,Supplier RoHS Declaration,2026-06-27,2028-06-26,Valid,Verified,,Ready
+DOC-0104,SUP-008,CMP-0052,Material Declaration / Test Report,2025-03-18,2027-03-18,Valid,Verified,,Ready
+DOC-0105,SUP-014,CMP-0053,Supplier RoHS Declaration,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0106,SUP-014,CMP-0053,Material Declaration / Test Report,2024-04-04,2026-04-04,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0107,SUP-009,CMP-0054,Supplier RoHS Declaration,2024-06-30,2026-06-30,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0108,SUP-009,CMP-0054,Material Declaration / Test Report,2026-07-25,2028-07-24,Valid,Verified,,Ready
+DOC-0109,SUP-009,CMP-0055,Supplier RoHS Declaration,2025-07-20,2027-07-20,Valid,Pending Verification,,Pending Verification
+DOC-0110,SUP-009,CMP-0055,Material Declaration / Test Report,2026-02-24,2028-02-24,Valid,Verified,,Ready
+DOC-0111,SUP-015,CMP-0056,Supplier RoHS Declaration,2025-08-03,2027-08-03,Valid,Verified,,Ready
+DOC-0112,SUP-015,CMP-0056,Material Declaration / Test Report,2026-02-10,2028-02-10,Valid,Verified,,Ready
+DOC-0113,SUP-001,CMP-0057,Supplier RoHS Declaration,2026-06-11,2028-06-10,Valid,Verified,,Ready
+DOC-0114,SUP-001,CMP-0057,Material Declaration / Test Report,2026-03-20,2028-03-19,Valid,Pending Verification,,Pending Verification
+DOC-0115,SUP-004,CMP-0058,Supplier RoHS Declaration,2026-01-07,2028-01-07,Valid,Verified,,Ready
+DOC-0116,SUP-004,CMP-0058,Material Declaration / Test Report,2025-03-30,2027-03-30,Valid,Verified,,Ready
+DOC-0117,SUP-005,CMP-0059,Supplier RoHS Declaration,2025-08-08,2027-08-08,Valid,Verified,,Ready
+DOC-0118,SUP-005,CMP-0059,Material Declaration / Test Report,2023-09-16,2025-09-15,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0119,SUP-012,CMP-0060,Supplier RoHS Declaration,2024-06-05,2026-06-05,Review Overdue,Pending Verification,Review date passed (24-month internal review policy),Review Overdue
+DOC-0120,SUP-012,CMP-0060,Material Declaration / Test Report,2026-03-13,2028-03-12,Valid,Verified,,Ready
+DOC-0121,SUP-023,CMP-0061,Supplier RoHS Declaration,2025-12-26,2027-12-26,Valid,Verified,,Ready
+DOC-0122,SUP-023,CMP-0061,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0123,SUP-021,CMP-0062,Supplier RoHS Declaration,2025-05-30,2027-05-30,Valid,Verified,,Ready
+DOC-0124,SUP-021,CMP-0062,Material Declaration / Test Report,2025-09-12,2027-09-12,Valid,Verified,,Ready
+DOC-0125,SUP-010,CMP-0063,Supplier RoHS Declaration,2025-11-14,2027-11-14,Valid,Verified,,Ready
+DOC-0126,SUP-010,CMP-0063,Material Declaration / Test Report,2025-06-06,2027-06-06,Valid,Verified,,Ready
+DOC-0127,SUP-009,CMP-0064,Supplier RoHS Declaration,2025-06-23,2027-06-23,Valid,Verified,,Ready
+DOC-0128,SUP-009,CMP-0064,Material Declaration / Test Report,2025-06-26,2027-06-26,Valid,Verified,,Ready
+DOC-0129,SUP-005,CMP-0065,Supplier RoHS Declaration,2026-10-18,2028-10-17,Valid,Verified,,Ready
+DOC-0130,SUP-005,CMP-0065,Material Declaration / Test Report,2024-07-09,2026-07-09,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0131,SUP-011,CMP-0066,Supplier RoHS Declaration,2026-01-21,2028-01-21,Valid,Verified,,Ready
+DOC-0132,SUP-011,CMP-0066,Material Declaration / Test Report,2026-07-02,2028-07-01,Valid,Verified,,Ready
+DOC-0133,SUP-017,CMP-0067,Supplier RoHS Declaration,2025-07-19,2027-07-19,Valid,Verified,,Ready
+DOC-0134,SUP-017,CMP-0067,Material Declaration / Test Report,2026-10-20,2028-10-19,Valid,Verified,,Ready
+DOC-0135,SUP-002,CMP-0068,Supplier RoHS Declaration,2025-05-14,2027-05-14,Valid,Pending Verification,,Pending Verification
+DOC-0136,SUP-002,CMP-0068,Material Declaration / Test Report,2025-10-25,2027-10-25,Valid,Verified,,Ready
+DOC-0137,SUP-002,CMP-0069,Supplier RoHS Declaration,2026-07-23,2028-07-22,Valid,Pending Verification,,Pending Verification
+DOC-0138,SUP-002,CMP-0069,Material Declaration / Test Report,2026-01-28,2028-01-28,Valid,Verified,,Ready
+DOC-0139,SUP-009,CMP-0070,Supplier RoHS Declaration,2025-04-30,2027-04-30,Valid,Pending Verification,,Pending Verification
+DOC-0140,SUP-009,CMP-0070,Material Declaration / Test Report,2026-09-05,2028-09-04,Valid,Verified,,Ready
+DOC-0141,SUP-014,CMP-0071,Supplier RoHS Declaration,2026-02-24,2028-02-24,Valid,Verified,,Ready
+DOC-0142,SUP-014,CMP-0071,Material Declaration / Test Report,2025-01-04,2027-01-04,Valid,Pending Verification,,Pending Verification
+DOC-0143,SUP-023,CMP-0072,Supplier RoHS Declaration,2025-07-22,2027-07-22,Valid,Verified,,Ready
+DOC-0144,SUP-023,CMP-0072,Material Declaration / Test Report,2026-02-02,2028-02-02,Valid,Verified,,Ready
+DOC-0145,SUP-019,CMP-0073,Supplier RoHS Declaration,2026-04-21,2028-04-20,Valid,Verified,,Ready
+DOC-0146,SUP-019,CMP-0073,Material Declaration / Test Report,2026-06-19,2028-06-18,Valid,Verified,,Ready
+DOC-0147,SUP-010,CMP-0074,Supplier RoHS Declaration,2024-07-08,2026-07-08,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0148,SUP-010,CMP-0074,Material Declaration / Test Report,2025-07-01,2027-07-01,Valid,Verified,,Ready
+DOC-0149,SUP-002,CMP-0075,Supplier RoHS Declaration,2026-09-10,2028-09-09,Valid,Verified,,Ready
+DOC-0150,SUP-002,CMP-0075,Material Declaration / Test Report,2026-04-14,2028-04-13,Valid,Verified,,Ready
+DOC-0151,SUP-004,CMP-0076,Supplier RoHS Declaration,2025-07-02,2027-07-02,Valid,Verified,,Ready
+DOC-0152,SUP-004,CMP-0076,Material Declaration / Test Report,2026-03-26,2028-03-25,Valid,Verified,,Ready
+DOC-0153,SUP-014,CMP-0077,Supplier RoHS Declaration,2024-10-28,2026-10-28,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0154,SUP-014,CMP-0077,Material Declaration / Test Report,2026-07-10,2028-07-09,Valid,Verified,,Ready
+DOC-0155,SUP-008,CMP-0078,Supplier RoHS Declaration,2025-01-12,2027-01-12,Valid,Verified,,Ready
+DOC-0156,SUP-008,CMP-0078,Material Declaration / Test Report,2025-02-10,2027-02-10,Valid,Verified,,Ready
+DOC-0157,SUP-014,CMP-0079,Supplier RoHS Declaration,2026-02-17,2028-02-17,Valid,Verified,,Ready
+DOC-0158,SUP-014,CMP-0079,Material Declaration / Test Report,2025-06-15,2027-06-15,Valid,Verified,,Ready
+DOC-0159,SUP-014,CMP-0080,Supplier RoHS Declaration,2024-02-28,2026-02-27,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0160,SUP-014,CMP-0080,Material Declaration / Test Report,2025-12-30,2027-12-30,Valid,Verified,,Ready
+DOC-0161,SUP-009,CMP-0081,Supplier RoHS Declaration,2025-11-17,2027-11-17,Valid,Verified,,Ready
+DOC-0162,SUP-009,CMP-0081,Material Declaration / Test Report,2025-12-20,2027-12-20,Valid,Verified,,Ready
+DOC-0163,SUP-002,CMP-0082,Supplier RoHS Declaration,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0164,SUP-002,CMP-0082,Material Declaration / Test Report,2026-04-29,2028-04-28,Valid,Verified,,Ready
+DOC-0165,SUP-015,CMP-0083,Supplier RoHS Declaration,2025-05-29,2027-05-29,Valid,Verified,,Ready
+DOC-0166,SUP-015,CMP-0083,Material Declaration / Test Report,2024-09-29,2026-09-29,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0167,SUP-008,CMP-0084,Supplier RoHS Declaration,2026-07-28,2028-07-27,Valid,Pending Verification,,Pending Verification
+DOC-0168,SUP-008,CMP-0084,Material Declaration / Test Report,2025-01-17,2027-01-17,Valid,Verified,,Ready
+DOC-0169,SUP-011,CMP-0085,Supplier RoHS Declaration,2026-04-17,2028-04-16,Valid,Verified,,Ready
+DOC-0170,SUP-011,CMP-0085,Material Declaration / Test Report,2026-03-28,2028-03-27,Valid,Verified,,Ready
+DOC-0171,SUP-009,CMP-0086,Supplier RoHS Declaration,2025-05-07,2027-05-07,Valid,Verified,,Ready
+DOC-0172,SUP-009,CMP-0086,Material Declaration / Test Report,2025-02-15,2027-02-15,Valid,Verified,,Ready
+DOC-0173,SUP-018,CMP-0087,Supplier RoHS Declaration,2025-12-05,2027-12-05,Valid,Verified,,Ready
+DOC-0174,SUP-018,CMP-0087,Material Declaration / Test Report,2026-05-10,2028-05-09,Valid,Pending Verification,,Pending Verification
+DOC-0175,SUP-009,CMP-0088,Supplier RoHS Declaration,2026-05-25,2028-05-24,Valid,Verified,,Ready
+DOC-0176,SUP-009,CMP-0088,Material Declaration / Test Report,2025-07-04,2027-07-04,Valid,Verified,,Ready
+DOC-0177,SUP-002,CMP-0089,Supplier RoHS Declaration,2026-01-30,2028-01-30,Valid,Verified,,Ready
+DOC-0178,SUP-002,CMP-0089,Material Declaration / Test Report,2023-08-21,2025-08-20,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0179,SUP-011,CMP-0090,Supplier RoHS Declaration,2025-12-23,2027-12-23,Valid,Verified,,Ready
+DOC-0180,SUP-011,CMP-0090,Material Declaration / Test Report,2025-12-14,2027-12-14,Valid,Verified,,Ready
+DOC-0181,SUP-013,CMP-0091,Supplier RoHS Declaration,2025-09-25,2027-09-25,Valid,Verified,,Ready
+DOC-0182,SUP-013,CMP-0091,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0183,SUP-014,CMP-0092,Supplier RoHS Declaration,2026-09-06,2028-09-05,Valid,Pending Verification,,Pending Verification
+DOC-0184,SUP-014,CMP-0092,Material Declaration / Test Report,2026-06-11,2028-06-10,Valid,Pending Verification,,Pending Verification
+DOC-0185,SUP-022,CMP-0093,Supplier RoHS Declaration,2026-10-13,2028-10-12,Valid,Verified,,Ready
+DOC-0186,SUP-022,CMP-0093,Material Declaration / Test Report,2026-02-12,2028-02-12,Valid,Verified,,Ready
+DOC-0187,SUP-007,CMP-0094,Supplier RoHS Declaration,2025-12-07,2027-12-07,Valid,Verified,,Ready
+DOC-0188,SUP-007,CMP-0094,Material Declaration / Test Report,2025-04-09,2027-04-09,Valid,Verified,,Ready
+DOC-0189,SUP-011,CMP-0095,Supplier RoHS Declaration,2026-03-26,2028-03-25,Valid,Verified,,Ready
+DOC-0190,SUP-011,CMP-0095,Material Declaration / Test Report,2026-01-25,2028-01-25,Valid,Verified,,Ready
+DOC-0191,SUP-024,CMP-0096,Supplier RoHS Declaration,2024-05-19,2026-05-19,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0192,SUP-024,CMP-0096,Material Declaration / Test Report,2025-03-04,2027-03-04,Valid,Verified,,Ready
+DOC-0193,SUP-011,CMP-0097,Supplier RoHS Declaration,2026-09-15,2028-09-14,Valid,Verified,,Ready
+DOC-0194,SUP-011,CMP-0097,Material Declaration / Test Report,2025-06-21,2027-06-21,Valid,Verified,,Ready
+DOC-0195,SUP-007,CMP-0098,Supplier RoHS Declaration,2025-03-11,2027-03-11,Valid,Verified,,Ready
+DOC-0196,SUP-007,CMP-0098,Material Declaration / Test Report,2023-12-10,2025-12-09,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0197,SUP-024,CMP-0099,Supplier RoHS Declaration,2025-08-10,2027-08-10,Valid,Pending Verification,,Pending Verification
+DOC-0198,SUP-024,CMP-0099,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0199,SUP-018,CMP-0100,Supplier RoHS Declaration,2023-10-15,2025-10-14,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0200,SUP-018,CMP-0100,Material Declaration / Test Report,2025-09-04,2027-09-04,Valid,Verified,,Ready
+DOC-0201,SUP-019,CMP-0101,Supplier RoHS Declaration,2025-03-08,2027-03-08,Valid,Verified,,Ready
+DOC-0202,SUP-019,CMP-0101,Material Declaration / Test Report,2026-08-03,2028-08-02,Valid,Verified,,Ready
+DOC-0203,SUP-015,CMP-0102,Supplier RoHS Declaration,2025-04-21,2027-04-21,Valid,Verified,,Ready
+DOC-0204,SUP-015,CMP-0102,Material Declaration / Test Report,2025-05-07,2027-05-07,Valid,Verified,,Ready
+DOC-0205,SUP-024,CMP-0103,Supplier RoHS Declaration,2026-06-11,2028-06-10,Valid,Verified,,Ready
+DOC-0206,SUP-024,CMP-0103,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0207,SUP-022,CMP-0104,Supplier RoHS Declaration,2025-12-15,2027-12-15,Valid,Pending Verification,,Pending Verification
+DOC-0208,SUP-022,CMP-0104,Material Declaration / Test Report,2025-08-02,2027-08-02,Valid,Verified,,Ready
+DOC-0209,SUP-025,CMP-0105,Supplier RoHS Declaration,2025-12-08,2027-12-08,Valid,Verified,,Ready
+DOC-0210,SUP-025,CMP-0105,Material Declaration / Test Report,2025-11-25,2027-11-25,Valid,Verified,,Ready
+DOC-0211,SUP-007,CMP-0106,Supplier RoHS Declaration,2026-02-09,2028-02-09,Valid,Verified,,Ready
+DOC-0212,SUP-007,CMP-0106,Material Declaration / Test Report,2026-10-09,2028-10-08,Valid,Verified,,Ready
+DOC-0213,SUP-016,CMP-0107,Supplier RoHS Declaration,2025-08-21,2027-08-21,Valid,Verified,,Ready
+DOC-0214,SUP-016,CMP-0107,Material Declaration / Test Report,2026-09-13,2028-09-12,Valid,Verified,,Ready
+DOC-0215,SUP-014,CMP-0108,Supplier RoHS Declaration,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0216,SUP-014,CMP-0108,Material Declaration / Test Report,2025-10-15,2027-10-15,Valid,Verified,,Ready
+DOC-0217,SUP-013,CMP-0109,Supplier RoHS Declaration,2026-09-30,2028-09-29,Valid,Pending Verification,,Pending Verification
+DOC-0218,SUP-013,CMP-0109,Material Declaration / Test Report,2025-12-02,2027-12-02,Valid,Verified,,Ready
+DOC-0219,SUP-023,CMP-0110,Supplier RoHS Declaration,2025-03-23,2027-03-23,Valid,Verified,,Ready
+DOC-0220,SUP-023,CMP-0110,Material Declaration / Test Report,2024-09-24,2026-09-24,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0221,SUP-004,CMP-0111,Supplier RoHS Declaration,2026-07-09,2028-07-08,Valid,Verified,,Ready
+DOC-0222,SUP-004,CMP-0111,Material Declaration / Test Report,2026-08-04,2028-08-03,Valid,Verified,,Ready
+DOC-0223,SUP-023,CMP-0112,Supplier RoHS Declaration,2025-01-05,2027-01-05,Valid,Pending Verification,,Pending Verification
+DOC-0224,SUP-023,CMP-0112,Material Declaration / Test Report,2025-08-17,2027-08-17,Valid,Verified,,Ready
+DOC-0225,SUP-004,CMP-0113,Supplier RoHS Declaration,2026-05-30,2028-05-29,Valid,Verified,,Ready
+DOC-0226,SUP-004,CMP-0113,Material Declaration / Test Report,2025-01-07,2027-01-07,Valid,Verified,,Ready
+DOC-0227,SUP-017,CMP-0114,Supplier RoHS Declaration,2025-08-16,2027-08-16,Valid,Pending Verification,,Pending Verification
+DOC-0228,SUP-017,CMP-0114,Material Declaration / Test Report,2026-01-05,2028-01-05,Valid,Verified,,Ready
+DOC-0229,SUP-015,CMP-0115,Supplier RoHS Declaration,2026-10-13,2028-10-12,Valid,Verified,,Ready
+DOC-0230,SUP-015,CMP-0115,Material Declaration / Test Report,2026-05-31,2028-05-30,Valid,Verified,,Ready
+DOC-0231,SUP-014,CMP-0116,Supplier RoHS Declaration,2023-11-22,2025-11-21,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0232,SUP-014,CMP-0116,Material Declaration / Test Report,2025-01-01,2027-01-01,Valid,Verified,,Ready
+DOC-0233,SUP-016,CMP-0117,Supplier RoHS Declaration,2025-03-23,2027-03-23,Valid,Pending Verification,,Pending Verification
+DOC-0234,SUP-016,CMP-0117,Material Declaration / Test Report,2025-03-21,2027-03-21,Valid,Verified,,Ready
+DOC-0235,SUP-021,CMP-0118,Supplier RoHS Declaration,2026-04-04,2028-04-03,Valid,Verified,,Ready
+DOC-0236,SUP-021,CMP-0118,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0237,SUP-021,CMP-0119,Supplier RoHS Declaration,2026-09-22,2028-09-21,Valid,Verified,,Ready
+DOC-0238,SUP-021,CMP-0119,Material Declaration / Test Report,2026-08-23,2028-08-22,Valid,Verified,,Ready
+DOC-0239,SUP-010,CMP-0120,Supplier RoHS Declaration,2026-03-11,2028-03-10,Valid,Verified,,Ready
+DOC-0240,SUP-010,CMP-0120,Material Declaration / Test Report,2026-05-18,2028-05-17,Valid,Verified,,Ready
+DOC-0241,SUP-018,CMP-0121,Supplier RoHS Declaration,2026-03-24,2028-03-23,Valid,Verified,,Ready
+DOC-0242,SUP-018,CMP-0121,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0243,SUP-023,CMP-0122,Supplier RoHS Declaration,2025-08-08,2027-08-08,Valid,Verified,,Ready
+DOC-0244,SUP-023,CMP-0122,Material Declaration / Test Report,2026-10-06,2028-10-05,Valid,Verified,,Ready
+DOC-0245,SUP-014,CMP-0123,Supplier RoHS Declaration,2026-04-02,2028-04-01,Valid,Verified,,Ready
+DOC-0246,SUP-014,CMP-0123,Material Declaration / Test Report,2025-09-19,2027-09-19,Valid,Verified,,Ready
+DOC-0247,SUP-007,CMP-0124,Supplier RoHS Declaration,2025-03-07,2027-03-07,Valid,Verified,,Ready
+DOC-0248,SUP-007,CMP-0124,Material Declaration / Test Report,2024-08-04,2026-08-04,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0249,SUP-023,CMP-0125,Supplier RoHS Declaration,2025-05-22,2027-05-22,Valid,Verified,,Ready
+DOC-0250,SUP-023,CMP-0125,Material Declaration / Test Report,2026-07-01,2028-06-30,Valid,Pending Verification,,Pending Verification
+DOC-0251,SUP-013,CMP-0126,Supplier RoHS Declaration,2025-10-31,2027-10-31,Valid,Verified,,Ready
+DOC-0252,SUP-013,CMP-0126,Material Declaration / Test Report,2026-04-20,2028-04-19,Valid,Verified,,Ready
+DOC-0253,SUP-025,CMP-0127,Supplier RoHS Declaration,2024-02-16,2026-02-15,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0254,SUP-025,CMP-0127,Material Declaration / Test Report,2026-07-10,2028-07-09,Valid,Pending Verification,,Pending Verification
+DOC-0255,SUP-014,CMP-0128,Supplier RoHS Declaration,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0256,SUP-014,CMP-0128,Material Declaration / Test Report,2025-08-28,2027-08-28,Valid,Verified,,Ready
+DOC-0257,SUP-020,CMP-0129,Supplier RoHS Declaration,2025-11-03,2027-11-03,Valid,Verified,,Ready
+DOC-0258,SUP-020,CMP-0129,Material Declaration / Test Report,2024-09-29,2026-09-29,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0259,SUP-016,CMP-0130,Supplier RoHS Declaration,2025-12-29,2027-12-29,Valid,Verified,,Ready
+DOC-0260,SUP-016,CMP-0130,Material Declaration / Test Report,2025-01-04,2027-01-04,Valid,Verified,,Ready
+DOC-0261,SUP-013,CMP-0131,Supplier RoHS Declaration,2025-07-07,2027-07-07,Valid,Verified,,Ready
+DOC-0262,SUP-013,CMP-0131,Material Declaration / Test Report,2025-01-08,2027-01-08,Valid,Pending Verification,,Pending Verification
+DOC-0263,SUP-005,CMP-0132,Supplier RoHS Declaration,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0264,SUP-005,CMP-0132,Material Declaration / Test Report,2026-05-04,2028-05-03,Valid,Verified,,Ready
+DOC-0265,SUP-019,CMP-0133,Supplier RoHS Declaration,2026-05-26,2028-05-25,Valid,Verified,,Ready
+DOC-0266,SUP-019,CMP-0133,Material Declaration / Test Report,2026-09-23,2028-09-22,Valid,Verified,,Ready
+DOC-0267,SUP-014,CMP-0134,Supplier RoHS Declaration,2026-01-05,2028-01-05,Valid,Verified,,Ready
+DOC-0268,SUP-014,CMP-0134,Material Declaration / Test Report,2026-05-24,2028-05-23,Valid,Verified,,Ready
+DOC-0269,SUP-009,CMP-0135,Supplier RoHS Declaration,2024-02-10,2026-02-09,Review Overdue,Pending Verification,Review date passed (24-month internal review policy),Review Overdue
+DOC-0270,SUP-009,CMP-0135,Material Declaration / Test Report,2026-04-30,2028-04-29,Valid,Verified,,Ready
+DOC-0271,SUP-011,CMP-0136,Supplier RoHS Declaration,2026-05-19,2028-05-18,Valid,Verified,,Ready
+DOC-0272,SUP-011,CMP-0136,Material Declaration / Test Report,2025-09-14,2027-09-14,Valid,Verified,,Ready
+DOC-0273,SUP-014,CMP-0137,Supplier RoHS Declaration,2026-02-03,2028-02-03,Valid,Verified,,Ready
+DOC-0274,SUP-014,CMP-0137,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0275,SUP-024,CMP-0138,Supplier RoHS Declaration,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0276,SUP-024,CMP-0138,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0277,SUP-008,CMP-0139,Supplier RoHS Declaration,2026-06-07,2028-06-06,Valid,Pending Verification,,Pending Verification
+DOC-0278,SUP-008,CMP-0139,Material Declaration / Test Report,2024-04-22,2026-04-22,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0279,SUP-002,CMP-0140,Supplier RoHS Declaration,2026-05-12,2028-05-11,Valid,Verified,,Ready
+DOC-0280,SUP-002,CMP-0140,Material Declaration / Test Report,,,Missing,Not Verified,Document not received from supplier,Missing
+DOC-0281,SUP-001,CMP-0141,Supplier RoHS Declaration,2026-07-30,2028-07-29,Valid,Verified,,Ready
+DOC-0282,SUP-001,CMP-0141,Material Declaration / Test Report,2024-03-03,2026-03-03,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0283,SUP-022,CMP-0142,Supplier RoHS Declaration,2025-05-01,2027-05-01,Valid,Verified,,Ready
+DOC-0284,SUP-022,CMP-0142,Material Declaration / Test Report,2025-01-18,2027-01-18,Valid,Verified,,Ready
+DOC-0285,SUP-023,CMP-0143,Supplier RoHS Declaration,2026-02-11,2028-02-11,Valid,Verified,,Ready
+DOC-0286,SUP-023,CMP-0143,Material Declaration / Test Report,2025-10-23,2027-10-23,Valid,Pending Verification,,Pending Verification
+DOC-0287,SUP-020,CMP-0144,Supplier RoHS Declaration,2026-07-26,2028-07-25,Valid,Verified,,Ready
+DOC-0288,SUP-020,CMP-0144,Material Declaration / Test Report,2025-03-27,2027-03-27,Valid,Verified,,Ready
+DOC-0289,SUP-006,CMP-0145,Supplier RoHS Declaration,2026-06-22,2028-06-21,Valid,Verified,,Ready
+DOC-0290,SUP-006,CMP-0145,Material Declaration / Test Report,2023-11-30,2025-11-29,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0291,SUP-010,CMP-0146,Supplier RoHS Declaration,2024-04-09,2026-04-09,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0292,SUP-010,CMP-0146,Material Declaration / Test Report,2026-02-19,2028-02-19,Valid,Verified,,Ready
+DOC-0293,SUP-013,CMP-0147,Supplier RoHS Declaration,2025-12-28,2027-12-28,Valid,Verified,,Ready
+DOC-0294,SUP-013,CMP-0147,Material Declaration / Test Report,2025-03-07,2027-03-07,Valid,Verified,,Ready
+DOC-0295,SUP-021,CMP-0148,Supplier RoHS Declaration,2026-02-01,2028-02-01,Valid,Verified,,Ready
+DOC-0296,SUP-021,CMP-0148,Material Declaration / Test Report,2024-03-30,2026-03-30,Review Overdue,Verified,Review date passed (24-month internal review policy),Review Overdue
+DOC-0297,SUP-022,CMP-0149,Supplier RoHS Declaration,2026-09-27,2028-09-26,Valid,Verified,,Ready
+DOC-0298,SUP-022,CMP-0149,Material Declaration / Test Report,2025-01-23,2027-01-23,Valid,Verified,,Ready
+DOC-0299,SUP-019,CMP-0150,Supplier RoHS Declaration,2026-04-29,2028-04-28,Valid,Verified,,Ready
+DOC-0300,SUP-019,CMP-0150,Material Declaration / Test Report,2026-03-03,2028-03-02,Valid,Verified,,Ready

@@ -1,0 +1,99 @@
+table,field,definition,example,nullable
+component_master,component_id,Purchased component identifier,CMP-0001,No
+component_master,component_name,Component name,Printed Circuit Board variant 01,No
+component_master,component_category,Component category,Printed Circuit Board,No
+component_master,supplier_id,Supplier identifier,SUP-023,No
+component_master,material_category,Material category,Ceramic,No
+component_master,component_criticality,Component criticality,High,No
+component_master,lifecycle_status,Lifecycle status,Active,No
+corrective_actions,action_id,Corrective action identifier,CAPA-0001,No
+corrective_actions,component_id,Purchased component identifier,CMP-0001,No
+corrective_actions,supplier_id,Supplier identifier,SUP-023,No
+corrective_actions,compliance_issue,Compliance issue,Missing substance data / compliance evidence,No
+corrective_actions,severity,Severity,Medium,No
+corrective_actions,responsible_department,Responsible department,Procurement,No
+corrective_actions,assigned_date,Assigned date,2026-07-03,No
+corrective_actions,target_closure_date,Planned action due date,2026-10-01,No
+corrective_actions,actual_closure_date,Closure date at or before cutoff; blank if not closed,2026-11-25,Yes
+corrective_actions,action_status,"Open, Overdue or Closed as of 2026-12-01",Overdue,No
+documentation_tracker,document_id,Required document record identifier,DOC-0001,No
+documentation_tracker,supplier_id,Supplier identifier,SUP-023,No
+documentation_tracker,component_id,Purchased component identifier,CMP-0001,No
+documentation_tracker,document_type,Document type,Supplier RoHS Declaration,No
+documentation_tracker,issue_date,Issue date,2026-06-23,Yes
+documentation_tracker,review_date,Internal document review date; not statutory expiry,2028-06-22,Yes
+documentation_tracker,document_status,Document status,Valid,No
+documentation_tracker,verification_status,Verification status,Verified,No
+documentation_tracker,missing_information,Missing information,Document not received from supplier,Yes
+documentation_tracker,document_readiness,"Ready only if current plus verified; otherwise missing, overdue or pending verification",Ready,No
+material_master,material_id,Homogeneous material identifier,MAT-0001,No
+material_master,component_id,Purchased component identifier,CMP-0001,No
+material_master,material_name,Material name,PCB laminate,No
+material_master,material_type,Material type,Composite / Other,No
+product_bom,product_id,Finished product identifier,PRD-01,No
+product_bom,component_id,Purchased component identifier,CMP-0018,No
+product_bom,quantity,Quantity,8,No
+product_bom,component_criticality,Component criticality,High,No
+product_master,product_id,Finished product identifier,PRD-01,No
+product_master,product_name,Product name,Rack Server RS-2400,No
+product_master,product_category,Product category,Server,No
+product_master,target_market,Target market,EU / Global,No
+product_master,lifecycle_stage,Lifecycle stage,Active,No
+regulatory_reference,substance_name,Substance name,Lead (Pb),No
+regulatory_reference,regulatory_limit_percent,General Annex II limit in percentage points (0.1 = 0.1%),0.1,No
+regulatory_reference,limit_ppm,Limit ppm,1000,No
+regulatory_reference,unit,Unit,% by weight (homogeneous material),No
+regulatory_reference,source,Source,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L0863,No
+substance_assessments,assessment_id,Unique assessment row identifier,ASM-00001,No
+substance_assessments,material_id,Homogeneous material identifier,MAT-0001,No
+substance_assessments,component_id,Purchased component identifier,CMP-0001,No
+substance_assessments,supplier_id,Supplier identifier,SUP-023,No
+substance_assessments,substance_name,Substance name,Lead (Pb),No
+substance_assessments,concentration_percent,Numeric percentage points by homogeneous-material weight; blank is missing,0.04862,Yes
+substance_assessments,concentration_unit,Weight-based concentration unit,% by weight (homogeneous material),No
+substance_assessments,regulatory_limit_percent,General Annex II limit in percentage points (0.1 = 0.1%),0.1,No
+substance_assessments,assessment_date,Assessment date,2025-09-27,No
+substance_assessments,evidence_type,Evidence type,Material Declaration (FMD),No
+substance_assessments,evidence_reference,Fictional evidence ID; missing indicates evidence gap,SIM-ASM-00001,Yes
+substance_assessments,exemption_status,Claim status; no regulatory exemption automatically approved,None,No
+substance_assessments,not_applicable_justification,Historical non-use assumption; insufficient for applicability decision,Original non-use assumption does not prove scope or concentration; request evidence.,Yes
+substance_assessments,assessment_status,Rule-based pair screening result; not legal conformity,Pass Screening,No
+substance_assessments,record_origin,Provenance in revised simulation,Original simulated assessment,No
+supplier_master,supplier_id,Supplier identifier,SUP-001,No
+supplier_master,supplier_name,Supplier name,Nova Electronics (simulated),No
+supplier_master,country,Country,Taiwan,No
+supplier_master,supplier_category,Supplier category,PCB & Assemblies,No
+supplier_master,contact_department,Contact department,Quality Assurance,No
+supplier_master,supplier_criticality,Supplier criticality,High,No
+component_compliance_summary,component_id,Purchased component identifier,CMP-0001,No
+component_compliance_summary,component_name,Component name,Printed Circuit Board variant 01,No
+component_compliance_summary,component_category,Component category,Printed Circuit Board,No
+component_compliance_summary,supplier_id,Supplier identifier,SUP-023,No
+component_compliance_summary,material_category,Material category,Ceramic,No
+component_compliance_summary,component_criticality,Component criticality,High,No
+component_compliance_summary,lifecycle_status,Lifecycle status,Active,No
+component_compliance_summary,supplier_name,Supplier name,Solar Systems (simulated),No
+component_compliance_summary,country,Country,Poland,No
+component_compliance_summary,component_screening_status,Worst recorded material-substance screen,Insufficient Evidence,No
+component_compliance_summary,risk_priority,"Rule-based triage priority, not legal status",High,No
+component_compliance_summary,products_used_in,Distinct finished products using component,2,No
+component_compliance_summary,document_gaps,Number of component docs not ready,0,No
+component_compliance_summary,open_actions,Actions not closed at snapshot date,1,No
+component_compliance_summary,overdue_actions,Actions past due and not closed,1,No
+component_compliance_summary,review_readiness,"Review required if screen, documentation or open action gap exists",Review Required,No
+component_compliance_summary,assessment_pairs,Number of modeled pairs,20,No
+component_compliance_summary,insufficient_pairs,Material-substance pairs lacking evidence,1,No
+material_compliance_summary,material_id,Homogeneous material identifier,MAT-0001,No
+material_compliance_summary,component_id,Purchased component identifier,CMP-0001,No
+material_compliance_summary,material_name,Material name,PCB laminate,No
+material_compliance_summary,material_type,Material type,Composite / Other,No
+material_compliance_summary,material_screening_status,Worst pair screen within material,Pass Screening,No
+product_compliance_summary,product_id,Finished product identifier,PRD-01,No
+product_compliance_summary,product_name,Product name,Rack Server RS-2400,No
+product_compliance_summary,product_category,Product category,Server,No
+product_compliance_summary,target_market,Target market,EU / Global,No
+product_compliance_summary,lifecycle_stage,Lifecycle stage,Active,No
+product_compliance_summary,product_review_status,Worst component screen in BOM,Potential Non-Compliance,No
+product_compliance_summary,components_in_bom,Components in bom,35,No
+product_compliance_summary,flagged_components,Flagged components,30,No
+product_compliance_summary,components_requiring_review,BOM components with review-required status,30,No

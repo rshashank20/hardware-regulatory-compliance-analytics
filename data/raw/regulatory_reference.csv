@@ -1,0 +1,11 @@
+substance_name,regulatory_limit_percent,limit_ppm,unit,source
+Lead (Pb),0.1,1000,% by weight (homogeneous material),https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L0863
+Cadmium (Cd),0.01,100,% by weight (homogeneous material),https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L0863
+Hexavalent Chromium (Cr VI),0.1,1000,% by weight (homogeneous material),https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L0863
+Polybrominated Biphenyls (PBB),0.1,1000,% by weight (homogeneous material),https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L0863
+Polybrominated Diphenyl Ethers (PBDE),0.1,1000,% by weight (homogeneous material),https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L0863
+Bis(2-ethylhexyl) phthalate (DEHP),0.1,1000,% by weight (homogeneous material),https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L0863
+Butyl benzyl phthalate (BBP),0.1,1000,% by weight (homogeneous material),https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L0863
+Dibutyl phthalate (DBP),0.1,1000,% by weight (homogeneous material),https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L0863
+Diisobutyl phthalate (DIBP),0.1,1000,% by weight (homogeneous material),https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L0863
+Mercury (Hg),0.1,1000,% by weight (homogeneous material),https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L0863

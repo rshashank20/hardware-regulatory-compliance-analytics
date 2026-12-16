@@ -1,0 +1,26 @@
+supplier_id,supplier_name,country,supplier_category,contact_department,supplier_criticality
+SUP-001,Nova Electronics (simulated),Taiwan,PCB & Assemblies,Quality Assurance,High
+SUP-002,Apex Components (simulated),China,Semiconductors,Product Engineering,High
+SUP-003,Vertex Systems (simulated),Malaysia,Connectors & Cables,Regulatory Compliance,Medium
+SUP-004,Quantum Technologies (simulated),Vietnam,Power Components,Quality Assurance,Medium
+SUP-005,Delta Industries (simulated),India,Mechanical & Enclosures,Quality Assurance,High
+SUP-006,Orion Electronics (simulated),South Korea,Passive Components,Regulatory Compliance,High
+SUP-007,Helix Components (simulated),Japan,Storage Devices,Quality Assurance,Medium
+SUP-008,Zenith Systems (simulated),Thailand,Thermal Solutions,Supplier Quality,High
+SUP-009,Atlas Technologies (simulated),Singapore,PCB & Assemblies,Product Engineering,Low
+SUP-010,Pioneer Industries (simulated),Mexico,Semiconductors,Quality Assurance,Medium
+SUP-011,Summit Electronics (simulated),Poland,Connectors & Cables,Regulatory Compliance,Medium
+SUP-012,Cobalt Components (simulated),Czech Republic,Power Components,Product Engineering,High
+SUP-013,Lumen Systems (simulated),Taiwan,Mechanical & Enclosures,Regulatory Compliance,Low
+SUP-014,Vector Technologies (simulated),China,Passive Components,Product Engineering,High
+SUP-015,Nexus Industries (simulated),Malaysia,Storage Devices,Supplier Quality,High
+SUP-016,Prime Electronics (simulated),Vietnam,Thermal Solutions,Product Engineering,Medium
+SUP-017,Axis Components (simulated),India,PCB & Assemblies,Quality Assurance,Medium
+SUP-018,Echo Systems (simulated),South Korea,Semiconductors,Quality Assurance,Low
+SUP-019,Fusion Technologies (simulated),Japan,Connectors & Cables,Supplier Quality,High
+SUP-020,Titan Industries (simulated),Thailand,Power Components,Product Engineering,Low
+SUP-021,Omega Electronics (simulated),Singapore,Mechanical & Enclosures,Product Engineering,Medium
+SUP-022,Ridge Components (simulated),Mexico,Passive Components,Quality Assurance,High
+SUP-023,Solar Systems (simulated),Poland,Storage Devices,Regulatory Compliance,Low
+SUP-024,Circuit Technologies (simulated),Czech Republic,Thermal Solutions,Quality Assurance,Low
+SUP-025,Metro Industries (simulated),Taiwan,PCB & Assemblies,Quality Assurance,Medium

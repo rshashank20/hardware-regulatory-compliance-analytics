@@ -1,0 +1,151 @@
+component_id,component_name,component_category,supplier_id,material_category,component_criticality,lifecycle_status
+CMP-0001,Printed Circuit Board variant 01,Printed Circuit Board,SUP-023,Ceramic,High,Active
+CMP-0002,Semiconductor variant 01,Semiconductor,SUP-021,Glass,High,Active
+CMP-0003,Connector variant 01,Connector,SUP-024,Composite,Medium,New Product Introduction
+CMP-0004,Cable Assembly variant 01,Cable Assembly,SUP-014,Composite,Medium,Active
+CMP-0005,Power Supply Unit variant 01,Power Supply Unit,SUP-005,Composite,Medium,New Product Introduction
+CMP-0006,Capacitor variant 01,Capacitor,SUP-004,Plastic / Polymer,Medium,Mature
+CMP-0007,Resistor variant 01,Resistor,SUP-014,Composite,High,Active
+CMP-0008,Inductor variant 01,Inductor,SUP-015,Composite,High,Active
+CMP-0009,Fan / Thermal variant 01,Fan / Thermal,SUP-001,Electronic Assembly,Medium,New Product Introduction
+CMP-0010,Enclosure variant 01,Enclosure,SUP-018,Ceramic,Low,Active
+CMP-0011,Storage Device variant 01,Storage Device,SUP-010,Glass,High,Active
+CMP-0012,Display Module variant 01,Display Module,SUP-024,Electronic Assembly,High,Active
+CMP-0013,Battery Pack variant 01,Battery Pack,SUP-006,Composite,Low,Mature
+CMP-0014,Switch variant 01,Switch,SUP-010,Electronic Assembly,Medium,Active
+CMP-0015,Transformer variant 01,Transformer,SUP-012,Plastic / Polymer,Medium,Mature
+CMP-0016,Printed Circuit Board variant 02,Printed Circuit Board,SUP-017,Metal,Medium,Active
+CMP-0017,Semiconductor variant 02,Semiconductor,SUP-004,Ceramic,Low,Mature
+CMP-0018,Connector variant 02,Connector,SUP-010,Plastic / Polymer,High,Mature
+CMP-0019,Cable Assembly variant 02,Cable Assembly,SUP-003,Metal,Medium,Mature
+CMP-0020,Power Supply Unit variant 02,Power Supply Unit,SUP-025,Composite,Low,Active
+CMP-0021,Capacitor variant 02,Capacitor,SUP-016,Composite,High,Active
+CMP-0022,Resistor variant 02,Resistor,SUP-020,Glass,Low,Mature
+CMP-0023,Inductor variant 02,Inductor,SUP-025,Electronic Assembly,Medium,New Product Introduction
+CMP-0024,Fan / Thermal variant 02,Fan / Thermal,SUP-013,Electronic Assembly,Medium,Active
+CMP-0025,Enclosure variant 02,Enclosure,SUP-017,Glass,High,Active
+CMP-0026,Storage Device variant 02,Storage Device,SUP-011,Metal,Medium,Active
+CMP-0027,Display Module variant 02,Display Module,SUP-008,Metal,High,New Product Introduction
+CMP-0028,Battery Pack variant 02,Battery Pack,SUP-008,Metal,Low,Mature
+CMP-0029,Switch variant 02,Switch,SUP-003,Composite,High,New Product Introduction
+CMP-0030,Transformer variant 02,Transformer,SUP-007,Composite,High,Mature
+CMP-0031,Printed Circuit Board variant 03,Printed Circuit Board,SUP-019,Composite,Medium,Mature
+CMP-0032,Semiconductor variant 03,Semiconductor,SUP-014,Plastic / Polymer,High,New Product Introduction
+CMP-0033,Connector variant 03,Connector,SUP-012,Glass,Medium,Mature
+CMP-0034,Cable Assembly variant 03,Cable Assembly,SUP-002,Electronic Assembly,Medium,New Product Introduction
+CMP-0035,Power Supply Unit variant 03,Power Supply Unit,SUP-002,Glass,Medium,Mature
+CMP-0036,Capacitor variant 03,Capacitor,SUP-004,Plastic / Polymer,High,Active
+CMP-0037,Resistor variant 03,Resistor,SUP-005,Glass,High,Active
+CMP-0038,Inductor variant 03,Inductor,SUP-003,Glass,Low,Mature
+CMP-0039,Fan / Thermal variant 03,Fan / Thermal,SUP-004,Metal,Medium,Active
+CMP-0040,Enclosure variant 03,Enclosure,SUP-001,Metal,Low,Mature
+CMP-0041,Storage Device variant 03,Storage Device,SUP-006,Glass,Medium,Active
+CMP-0042,Display Module variant 03,Display Module,SUP-013,Metal,High,Active
+CMP-0043,Battery Pack variant 03,Battery Pack,SUP-013,Ceramic,Low,Mature
+CMP-0044,Switch variant 03,Switch,SUP-010,Glass,Medium,New Product Introduction
+CMP-0045,Transformer variant 03,Transformer,SUP-018,Electronic Assembly,Medium,Active
+CMP-0046,Printed Circuit Board variant 04,Printed Circuit Board,SUP-010,Plastic / Polymer,Low,Active
+CMP-0047,Semiconductor variant 04,Semiconductor,SUP-018,Metal,Medium,Active
+CMP-0048,Connector variant 04,Connector,SUP-019,Glass,Medium,Mature
+CMP-0049,Cable Assembly variant 04,Cable Assembly,SUP-006,Metal,Low,Active
+CMP-0050,Power Supply Unit variant 04,Power Supply Unit,SUP-006,Metal,Medium,New Product Introduction
+CMP-0051,Capacitor variant 04,Capacitor,SUP-008,Glass,High,Mature
+CMP-0052,Resistor variant 04,Resistor,SUP-008,Composite,Medium,Active
+CMP-0053,Inductor variant 04,Inductor,SUP-014,Electronic Assembly,Medium,Active
+CMP-0054,Fan / Thermal variant 04,Fan / Thermal,SUP-009,Plastic / Polymer,Medium,Active
+CMP-0055,Enclosure variant 04,Enclosure,SUP-009,Glass,High,New Product Introduction
+CMP-0056,Storage Device variant 04,Storage Device,SUP-015,Ceramic,Low,Mature
+CMP-0057,Display Module variant 04,Display Module,SUP-001,Glass,Medium,Active
+CMP-0058,Battery Pack variant 04,Battery Pack,SUP-004,Metal,Medium,Active
+CMP-0059,Switch variant 04,Switch,SUP-005,Ceramic,Low,Mature
+CMP-0060,Transformer variant 04,Transformer,SUP-012,Ceramic,High,Mature
+CMP-0061,Printed Circuit Board variant 05,Printed Circuit Board,SUP-023,Ceramic,Medium,End of Life
+CMP-0062,Semiconductor variant 05,Semiconductor,SUP-021,Composite,High,Mature
+CMP-0063,Connector variant 05,Connector,SUP-010,Electronic Assembly,High,Mature
+CMP-0064,Cable Assembly variant 05,Cable Assembly,SUP-009,Metal,Low,New Product Introduction
+CMP-0065,Power Supply Unit variant 05,Power Supply Unit,SUP-005,Ceramic,High,Active
+CMP-0066,Capacitor variant 05,Capacitor,SUP-011,Plastic / Polymer,Medium,Mature
+CMP-0067,Resistor variant 05,Resistor,SUP-017,Glass,High,Mature
+CMP-0068,Inductor variant 05,Inductor,SUP-002,Metal,Medium,Mature
+CMP-0069,Fan / Thermal variant 05,Fan / Thermal,SUP-002,Metal,Medium,Active
+CMP-0070,Enclosure variant 05,Enclosure,SUP-009,Plastic / Polymer,Medium,Active
+CMP-0071,Storage Device variant 05,Storage Device,SUP-014,Composite,High,Active
+CMP-0072,Display Module variant 05,Display Module,SUP-023,Plastic / Polymer,Medium,Mature
+CMP-0073,Battery Pack variant 05,Battery Pack,SUP-019,Composite,High,Active
+CMP-0074,Switch variant 05,Switch,SUP-010,Ceramic,Low,Mature
+CMP-0075,Transformer variant 05,Transformer,SUP-002,Ceramic,High,Active
+CMP-0076,Printed Circuit Board variant 06,Printed Circuit Board,SUP-004,Ceramic,Low,Mature
+CMP-0077,Semiconductor variant 06,Semiconductor,SUP-014,Composite,Medium,Mature
+CMP-0078,Connector variant 06,Connector,SUP-008,Plastic / Polymer,Low,Mature
+CMP-0079,Cable Assembly variant 06,Cable Assembly,SUP-014,Metal,High,Mature
+CMP-0080,Power Supply Unit variant 06,Power Supply Unit,SUP-014,Electronic Assembly,Low,Mature
+CMP-0081,Capacitor variant 06,Capacitor,SUP-009,Plastic / Polymer,Low,Active
+CMP-0082,Resistor variant 06,Resistor,SUP-002,Glass,High,Mature
+CMP-0083,Inductor variant 06,Inductor,SUP-015,Ceramic,Medium,Mature
+CMP-0084,Fan / Thermal variant 06,Fan / Thermal,SUP-008,Plastic / Polymer,High,Active
+CMP-0085,Enclosure variant 06,Enclosure,SUP-011,Ceramic,Low,End of Life
+CMP-0086,Storage Device variant 06,Storage Device,SUP-009,Ceramic,Medium,Active
+CMP-0087,Display Module variant 06,Display Module,SUP-018,Ceramic,Low,Active
+CMP-0088,Battery Pack variant 06,Battery Pack,SUP-009,Plastic / Polymer,Medium,End of Life
+CMP-0089,Switch variant 06,Switch,SUP-002,Metal,Medium,Active
+CMP-0090,Transformer variant 06,Transformer,SUP-011,Glass,Medium,Active
+CMP-0091,Printed Circuit Board variant 07,Printed Circuit Board,SUP-013,Composite,High,Active
+CMP-0092,Semiconductor variant 07,Semiconductor,SUP-014,Metal,Medium,Mature
+CMP-0093,Connector variant 07,Connector,SUP-022,Electronic Assembly,Low,New Product Introduction
+CMP-0094,Cable Assembly variant 07,Cable Assembly,SUP-007,Ceramic,Medium,Mature
+CMP-0095,Power Supply Unit variant 07,Power Supply Unit,SUP-011,Composite,Medium,Mature
+CMP-0096,Capacitor variant 07,Capacitor,SUP-024,Ceramic,Medium,New Product Introduction
+CMP-0097,Resistor variant 07,Resistor,SUP-011,Glass,Medium,Active
+CMP-0098,Inductor variant 07,Inductor,SUP-007,Glass,Medium,Active
+CMP-0099,Fan / Thermal variant 07,Fan / Thermal,SUP-024,Plastic / Polymer,Medium,Active
+CMP-0100,Enclosure variant 07,Enclosure,SUP-018,Metal,Medium,Active
+CMP-0101,Storage Device variant 07,Storage Device,SUP-019,Composite,Medium,Active
+CMP-0102,Display Module variant 07,Display Module,SUP-015,Electronic Assembly,High,Active
+CMP-0103,Battery Pack variant 07,Battery Pack,SUP-024,Plastic / Polymer,Medium,Active
+CMP-0104,Switch variant 07,Switch,SUP-022,Electronic Assembly,Medium,Active
+CMP-0105,Transformer variant 07,Transformer,SUP-025,Plastic / Polymer,Medium,Active
+CMP-0106,Printed Circuit Board variant 08,Printed Circuit Board,SUP-007,Plastic / Polymer,High,Active
+CMP-0107,Semiconductor variant 08,Semiconductor,SUP-016,Composite,Low,Active
+CMP-0108,Connector variant 08,Connector,SUP-014,Electronic Assembly,Medium,New Product Introduction
+CMP-0109,Cable Assembly variant 08,Cable Assembly,SUP-013,Glass,Medium,Active
+CMP-0110,Power Supply Unit variant 08,Power Supply Unit,SUP-023,Metal,Low,Mature
+CMP-0111,Capacitor variant 08,Capacitor,SUP-004,Glass,High,Mature
+CMP-0112,Resistor variant 08,Resistor,SUP-023,Composite,Medium,Active
+CMP-0113,Inductor variant 08,Inductor,SUP-004,Glass,High,Active
+CMP-0114,Fan / Thermal variant 08,Fan / Thermal,SUP-017,Composite,Medium,End of Life
+CMP-0115,Enclosure variant 08,Enclosure,SUP-015,Composite,Low,Mature
+CMP-0116,Storage Device variant 08,Storage Device,SUP-014,Composite,Medium,Active
+CMP-0117,Display Module variant 08,Display Module,SUP-016,Glass,High,Active
+CMP-0118,Battery Pack variant 08,Battery Pack,SUP-021,Ceramic,Low,Active
+CMP-0119,Switch variant 08,Switch,SUP-021,Plastic / Polymer,High,Active
+CMP-0120,Transformer variant 08,Transformer,SUP-010,Plastic / Polymer,High,Active
+CMP-0121,Printed Circuit Board variant 09,Printed Circuit Board,SUP-018,Metal,High,Active
+CMP-0122,Semiconductor variant 09,Semiconductor,SUP-023,Plastic / Polymer,Medium,Active
+CMP-0123,Connector variant 09,Connector,SUP-014,Ceramic,Medium,Active
+CMP-0124,Cable Assembly variant 09,Cable Assembly,SUP-007,Glass,Medium,New Product Introduction
+CMP-0125,Power Supply Unit variant 09,Power Supply Unit,SUP-023,Metal,Low,New Product Introduction
+CMP-0126,Capacitor variant 09,Capacitor,SUP-013,Glass,High,Active
+CMP-0127,Resistor variant 09,Resistor,SUP-025,Glass,Low,End of Life
+CMP-0128,Inductor variant 09,Inductor,SUP-014,Composite,Medium,Active
+CMP-0129,Fan / Thermal variant 09,Fan / Thermal,SUP-020,Plastic / Polymer,Medium,Active
+CMP-0130,Enclosure variant 09,Enclosure,SUP-016,Metal,Medium,New Product Introduction
+CMP-0131,Storage Device variant 09,Storage Device,SUP-013,Electronic Assembly,High,Active
+CMP-0132,Display Module variant 09,Display Module,SUP-005,Composite,Medium,Mature
+CMP-0133,Battery Pack variant 09,Battery Pack,SUP-019,Composite,Medium,Active
+CMP-0134,Switch variant 09,Switch,SUP-014,Plastic / Polymer,Low,Active
+CMP-0135,Transformer variant 09,Transformer,SUP-009,Glass,Medium,Active
+CMP-0136,Printed Circuit Board variant 10,Printed Circuit Board,SUP-011,Glass,High,End of Life
+CMP-0137,Semiconductor variant 10,Semiconductor,SUP-014,Ceramic,Low,Active
+CMP-0138,Connector variant 10,Connector,SUP-024,Composite,High,End of Life
+CMP-0139,Cable Assembly variant 10,Cable Assembly,SUP-008,Electronic Assembly,High,End of Life
+CMP-0140,Power Supply Unit variant 10,Power Supply Unit,SUP-002,Metal,Low,Active
+CMP-0141,Capacitor variant 10,Capacitor,SUP-001,Composite,High,Active
+CMP-0142,Resistor variant 10,Resistor,SUP-022,Metal,Medium,Active
+CMP-0143,Inductor variant 10,Inductor,SUP-023,Ceramic,Low,Active
+CMP-0144,Fan / Thermal variant 10,Fan / Thermal,SUP-020,Electronic Assembly,Medium,Mature
+CMP-0145,Enclosure variant 10,Enclosure,SUP-006,Ceramic,High,Active
+CMP-0146,Storage Device variant 10,Storage Device,SUP-010,Composite,Medium,End of Life
+CMP-0147,Display Module variant 10,Display Module,SUP-013,Electronic Assembly,High,Active
+CMP-0148,Battery Pack variant 10,Battery Pack,SUP-021,Plastic / Polymer,High,Mature
+CMP-0149,Switch variant 10,Switch,SUP-022,Composite,Low,Mature
+CMP-0150,Transformer variant 10,Transformer,SUP-019,Metal,Medium,Active

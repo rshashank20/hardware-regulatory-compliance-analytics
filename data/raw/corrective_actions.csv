@@ -1,0 +1,72 @@
+action_id,component_id,supplier_id,compliance_issue,severity,responsible_department,assigned_date,target_closure_date,actual_closure_date,action_status
+CAPA-0001,CMP-0001,SUP-023,Missing substance data / compliance evidence,Medium,Procurement,2026-07-03,2026-10-01,,Overdue
+CAPA-0002,CMP-0004,SUP-014,Substance concentration above RoHS limit - investigation required,High,Supplier Quality,2026-07-02,2026-09-30,,Overdue
+CAPA-0003,CMP-0007,SUP-014,Substance concentration above RoHS limit - investigation required,Critical,Procurement,2026-09-20,2026-12-19,,Open
+CAPA-0004,CMP-0008,SUP-015,Missing substance data / compliance evidence,Medium,Product Engineering,2026-10-10,2026-12-09,2026-11-25,Closed
+CAPA-0005,CMP-0010,SUP-018,Missing substance data / compliance evidence,Medium,Procurement,2026-06-08,2026-08-07,,Overdue
+CAPA-0006,CMP-0013,SUP-006,Missing substance data / compliance evidence,Medium,Supplier Quality,2026-06-15,2026-07-15,,Overdue
+CAPA-0007,CMP-0016,SUP-017,Missing substance data / compliance evidence,Medium,Procurement,2026-10-29,2026-11-28,,Overdue
+CAPA-0008,CMP-0022,SUP-020,Substance concentration above RoHS limit - investigation required,High,Regulatory Compliance,2026-08-03,2026-11-01,,Overdue
+CAPA-0009,CMP-0024,SUP-013,Missing substance data / compliance evidence,Medium,Quality Assurance,2026-07-20,2026-09-03,,Overdue
+CAPA-0010,CMP-0025,SUP-017,Missing substance data / compliance evidence,Medium,Supplier Quality,2026-06-05,2026-07-20,,Overdue
+CAPA-0011,CMP-0029,SUP-003,Missing substance data / compliance evidence,Medium,Quality Assurance,2026-08-28,2026-10-12,,Overdue
+CAPA-0012,CMP-0030,SUP-007,Missing substance data / compliance evidence,Medium,Quality Assurance,2026-07-13,2026-09-11,,Overdue
+CAPA-0013,CMP-0034,SUP-002,Substance concentration above RoHS limit - investigation required,High,Supplier Quality,2026-06-17,2026-08-01,,Overdue
+CAPA-0014,CMP-0035,SUP-002,Substance concentration above RoHS limit - investigation required,High,Procurement,2026-06-23,2026-09-21,,Overdue
+CAPA-0015,CMP-0040,SUP-001,Missing substance data / compliance evidence,Medium,Quality Assurance,2026-08-16,2026-10-15,,Overdue
+CAPA-0016,CMP-0043,SUP-013,Missing substance data / compliance evidence,Medium,Procurement,2026-07-28,2026-10-26,2026-10-26,Closed
+CAPA-0017,CMP-0046,SUP-010,Substance concentration above RoHS limit - investigation required,High,Quality Assurance,2026-06-08,2026-08-07,2026-08-05,Closed
+CAPA-0018,CMP-0050,SUP-006,Missing substance data / compliance evidence,Medium,Supplier Quality,2026-10-21,2027-01-19,,Open
+CAPA-0019,CMP-0051,SUP-008,Missing substance data / compliance evidence,Medium,Supplier Quality,2026-10-17,2027-01-15,,Open
+CAPA-0020,CMP-0053,SUP-014,Substance concentration above RoHS limit - investigation required,High,Procurement,2026-08-29,2026-09-28,2026-09-24,Closed
+CAPA-0021,CMP-0058,SUP-004,Missing substance data / compliance evidence,Medium,Supplier Quality,2026-10-26,2026-12-10,,Open
+CAPA-0022,CMP-0059,SUP-005,Missing substance data / compliance evidence,Medium,Quality Assurance,2026-11-24,2026-12-24,,Open
+CAPA-0023,CMP-0064,SUP-009,Missing substance data / compliance evidence,Medium,Procurement,2026-07-29,2026-09-12,,Overdue
+CAPA-0024,CMP-0065,SUP-005,Missing substance data / compliance evidence,Medium,Procurement,2026-07-11,2026-10-09,2026-10-01,Closed
+CAPA-0025,CMP-0066,SUP-011,Substance concentration above RoHS limit - investigation required,High,Procurement,2026-11-16,2027-02-14,,Open
+CAPA-0026,CMP-0069,SUP-002,Substance concentration above RoHS limit - investigation required,High,Product Engineering,2026-06-30,2026-08-14,,Overdue
+CAPA-0027,CMP-0071,SUP-014,Exemption claim requires verification against Annex III/IV,High,Quality Assurance,2026-09-30,2026-10-30,2026-10-19,Closed
+CAPA-0028,CMP-0072,SUP-023,Missing substance data / compliance evidence,Medium,Product Engineering,2026-06-09,2026-09-07,,Overdue
+CAPA-0029,CMP-0074,SUP-010,Missing substance data / compliance evidence,Medium,Procurement,2026-06-16,2026-07-16,,Overdue
+CAPA-0030,CMP-0075,SUP-002,Substance concentration above RoHS limit - investigation required,Critical,Procurement,2026-09-17,2026-11-16,,Overdue
+CAPA-0031,CMP-0076,SUP-004,Missing substance data / compliance evidence,Medium,Regulatory Compliance,2026-09-23,2026-11-22,2026-11-07,Closed
+CAPA-0032,CMP-0077,SUP-014,Substance concentration above RoHS limit - investigation required,High,Procurement,2026-07-23,2026-09-06,,Overdue
+CAPA-0033,CMP-0080,SUP-014,Substance concentration above RoHS limit - investigation required,High,Product Engineering,2026-07-25,2026-10-23,,Overdue
+CAPA-0034,CMP-0085,SUP-011,Missing substance data / compliance evidence,Medium,Regulatory Compliance,2026-06-15,2026-07-15,,Overdue
+CAPA-0035,CMP-0086,SUP-009,Substance concentration above RoHS limit - investigation required,High,Quality Assurance,2026-09-26,2026-11-25,,Overdue
+CAPA-0036,CMP-0087,SUP-018,Missing substance data / compliance evidence,Medium,Product Engineering,2026-08-18,2026-09-17,2026-09-03,Closed
+CAPA-0037,CMP-0088,SUP-009,Missing substance data / compliance evidence,Medium,Product Engineering,2026-07-16,2026-08-15,,Overdue
+CAPA-0038,CMP-0089,SUP-002,Substance concentration above RoHS limit - investigation required,High,Regulatory Compliance,2026-11-20,2027-01-04,,Open
+CAPA-0039,CMP-0090,SUP-011,Missing substance data / compliance evidence,Medium,Product Engineering,2026-09-03,2026-10-03,2026-10-03,Closed
+CAPA-0040,CMP-0091,SUP-013,Missing substance data / compliance evidence,Medium,Procurement,2026-09-23,2026-11-22,,Overdue
+CAPA-0041,CMP-0092,SUP-014,Missing substance data / compliance evidence,Medium,Regulatory Compliance,2026-09-24,2026-11-23,,Overdue
+CAPA-0042,CMP-0093,SUP-022,Missing substance data / compliance evidence,Medium,Supplier Quality,2026-06-17,2026-08-16,,Overdue
+CAPA-0043,CMP-0094,SUP-007,Missing substance data / compliance evidence,Medium,Procurement,2026-07-09,2026-09-07,,Overdue
+CAPA-0044,CMP-0095,SUP-011,Missing substance data / compliance evidence,Medium,Procurement,2026-10-13,2027-01-11,,Open
+CAPA-0045,CMP-0098,SUP-007,Missing substance data / compliance evidence,Medium,Procurement,2026-07-12,2026-08-26,2026-08-23,Closed
+CAPA-0046,CMP-0099,SUP-024,Missing substance data / compliance evidence,Medium,Product Engineering,2026-11-03,2027-02-01,,Open
+CAPA-0047,CMP-0100,SUP-018,Missing substance data / compliance evidence,Medium,Product Engineering,2026-10-06,2026-12-05,,Open
+CAPA-0048,CMP-0103,SUP-024,Missing substance data / compliance evidence,Medium,Supplier Quality,2026-08-06,2026-10-05,,Overdue
+CAPA-0049,CMP-0104,SUP-022,Missing substance data / compliance evidence,Medium,Quality Assurance,2026-10-29,2026-12-13,,Open
+CAPA-0050,CMP-0106,SUP-007,Missing substance data / compliance evidence,Medium,Quality Assurance,2026-07-06,2026-09-04,,Overdue
+CAPA-0051,CMP-0108,SUP-014,Missing substance data / compliance evidence,Medium,Quality Assurance,2026-11-07,2026-12-22,,Open
+CAPA-0052,CMP-0110,SUP-023,Missing substance data / compliance evidence,Medium,Product Engineering,2026-10-20,2026-12-19,,Open
+CAPA-0053,CMP-0118,SUP-021,Exemption claim requires verification against Annex III/IV,High,Supplier Quality,2026-09-12,2026-10-12,2026-09-28,Closed
+CAPA-0054,CMP-0119,SUP-021,Substance concentration above RoHS limit - investigation required,Critical,Procurement,2026-09-25,2026-11-09,,Overdue
+CAPA-0055,CMP-0122,SUP-023,Missing substance data / compliance evidence,Medium,Product Engineering,2026-10-01,2026-11-15,,Overdue
+CAPA-0056,CMP-0123,SUP-014,Substance concentration above RoHS limit - investigation required,High,Supplier Quality,2026-10-02,2026-11-16,2026-11-16,Closed
+CAPA-0057,CMP-0124,SUP-007,Missing substance data / compliance evidence,Medium,Quality Assurance,2026-07-26,2026-10-24,,Overdue
+CAPA-0058,CMP-0128,SUP-014,Exemption claim requires verification against Annex III/IV,High,Quality Assurance,2026-10-08,2027-01-06,,Open
+CAPA-0059,CMP-0129,SUP-020,Substance concentration above RoHS limit - investigation required,High,Procurement,2026-08-19,2026-10-18,,Overdue
+CAPA-0060,CMP-0134,SUP-014,Missing substance data / compliance evidence,Medium,Supplier Quality,2026-09-20,2026-12-19,,Open
+CAPA-0061,CMP-0135,SUP-009,Missing substance data / compliance evidence,Medium,Supplier Quality,2026-08-27,2026-09-26,,Overdue
+CAPA-0062,CMP-0136,SUP-011,Missing substance data / compliance evidence,Medium,Quality Assurance,2026-09-24,2026-11-08,2026-10-24,Closed
+CAPA-0063,CMP-0137,SUP-014,Exemption claim requires verification against Annex III/IV,High,Quality Assurance,2026-10-31,2026-12-15,,Open
+CAPA-0064,CMP-0138,SUP-024,Substance concentration above RoHS limit - investigation required,Critical,Regulatory Compliance,2026-09-30,2026-12-29,,Open
+CAPA-0065,CMP-0139,SUP-008,Missing substance data / compliance evidence,Medium,Supplier Quality,2026-07-22,2026-10-20,2026-10-20,Closed
+CAPA-0066,CMP-0140,SUP-002,Missing substance data / compliance evidence,Medium,Product Engineering,2026-07-06,2026-08-05,,Overdue
+CAPA-0067,CMP-0143,SUP-023,Missing substance data / compliance evidence,Medium,Regulatory Compliance,2026-10-20,2026-11-19,,Overdue
+CAPA-0068,CMP-0145,SUP-006,Substance concentration above RoHS limit - investigation required,Critical,Regulatory Compliance,2026-09-17,2026-11-16,,Overdue
+CAPA-0069,CMP-0146,SUP-010,Substance concentration above RoHS limit - investigation required,High,Supplier Quality,2026-07-24,2026-10-22,,Overdue
+CAPA-0070,CMP-0148,SUP-021,Substance concentration above RoHS limit - investigation required,Critical,Procurement,2026-10-02,2026-12-31,,Open
+CAPA-0071,CMP-0150,SUP-019,Missing substance data / compliance evidence,Medium,Quality Assurance,2026-07-19,2026-10-17,2026-10-07,Closed

@@ -1,0 +1,13 @@
+from pathlib import Path
+import csv
+ROOT=Path(__file__).resolve().parents[1]
+meaning={'assessment_id':'Unique assessment row identifier','material_id':'Homogeneous material identifier','component_id':'Purchased component identifier','supplier_id':'Supplier identifier','product_id':'Finished product identifier','document_id':'Required document record identifier','action_id':'Corrective action identifier','concentration_percent':'Numeric percentage points by homogeneous-material weight; blank is missing','regulatory_limit_percent':'General Annex II limit in percentage points (0.1 = 0.1%)','concentration_unit':'Weight-based concentration unit','assessment_status':'Rule-based pair screening result; not legal conformity','component_screening_status':'Worst recorded material-substance screen','product_review_status':'Worst component screen in BOM','material_screening_status':'Worst pair screen within material','review_readiness':'Review required if screen, documentation or open action gap exists','document_readiness':'Ready only if current plus verified; otherwise missing, overdue or pending verification','risk_priority':'Rule-based triage priority, not legal status','record_origin':'Provenance in revised simulation','evidence_reference':'Fictional evidence ID; missing indicates evidence gap','exemption_status':'Claim status; no regulatory exemption automatically approved','products_used_in':'Distinct finished products using component','document_gaps':'Number of component docs not ready','open_actions':'Actions not closed at snapshot date','overdue_actions':'Actions past due and not closed','components_requiring_review':'BOM components with review-required status','insufficient_pairs':'Material-substance pairs lacking evidence','assessment_pairs':'Number of modeled pairs','action_status':'Open, Overdue or Closed as of 2026-12-01','review_date':'Internal document review date; not statutory expiry','actual_closure_date':'Closure date at or before cutoff; blank if not closed','target_closure_date':'Planned action due date','not_applicable_justification':'Historical non-use assumption; insufficient for applicability decision'}
+rows=[]
+for folder in ('raw','processed'):
+ for f in sorted((ROOT/'data'/folder).glob('*.csv')):
+  data=list(csv.DictReader(f.open()))
+  for k in data[0]:
+   vals=[r[k] for r in data if r[k]!='']
+   rows.append({'table':f.stem,'field':k,'definition':meaning.get(k,k.replace('_',' ').capitalize()),'example':vals[0] if vals else '(blank)','nullable':'Yes' if any(r[k]=='' for r in data) else 'No'})
+with (ROOT/'documentation/data_dictionary.csv').open('w',newline='') as f:
+ w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)

@@ -1,0 +1,90 @@
+[
+  {
+    "check": "Unique assessment IDs",
+    "pass": true
+  },
+  {
+    "check": "Full 300 \u00d7 10 pair coverage",
+    "pass": true
+  },
+  {
+    "check": "All materials resolve",
+    "pass": true
+  },
+  {
+    "check": "Correct RoHS limits",
+    "pass": true
+  },
+  {
+    "check": "Assessment refers to authoritative component and supplier",
+    "pass": true
+  },
+  {
+    "check": "Every screening status re-derived",
+    "pass": true
+  },
+  {
+    "check": "Zero evidence gaps pass",
+    "pass": true
+  },
+  {
+    "check": "Numeric zero and equality pass",
+    "pass": true
+  },
+  {
+    "check": "Above limit cannot pass",
+    "pass": true
+  },
+  {
+    "check": "Component rollup recomputed",
+    "pass": true
+  },
+  {
+    "check": "BOM unique and all foreign keys resolve",
+    "pass": true
+  },
+  {
+    "check": "All supplier keys resolve",
+    "pass": true
+  },
+  {
+    "check": "Document counts by component",
+    "pass": true
+  },
+  {
+    "check": "Document readiness checks both currency and verification",
+    "pass": true
+  },
+  {
+    "check": "No future actual action closures",
+    "pass": true
+  },
+  {
+    "check": "Action status independently derived",
+    "pass": true
+  },
+  {
+    "check": "Component readiness re-derived",
+    "pass": true
+  },
+  {
+    "check": "Product exposure recomputed",
+    "pass": true
+  },
+  {
+    "check": "Assessment counts reconcile",
+    "pass": true
+  },
+  {
+    "check": "Component counts reconcile",
+    "pass": true
+  },
+  {
+    "check": "Document/action counts reconcile",
+    "pass": true
+  },
+  {
+    "check": "All product exposure and review counts reconcile",
+    "pass": true
+  }
+]

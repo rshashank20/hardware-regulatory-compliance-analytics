@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-01",
+  "suppliers": 25,
+  "components": 150,
+  "products": 8,
+  "materials": 300,
+  "assessments": 3000,
+  "source_assessments": 1820,
+  "added_assessments": 1180,
+  "documents": 300,
+  "actions": 71,
+  "assessment_status": {
+    "Pass Screening": 2733,
+    "Insufficient Evidence": 223,
+    "Potential Non-Compliance": 30,
+    "Exemption Review Required": 14
+  },
+  "component_status": {
+    "Insufficient Evidence": 90,
+    "Pass Screening": 30,
+    "Potential Non-Compliance": 24,
+    "Exemption Review Required": 6
+  },
+  "risk": {
+    "High": 68,
+    "Medium": 54,
+    "Critical": 12,
+    "Low": 16
+  },
+  "document_status": {
+    "Ready": 220,
+    "Missing": 20,
+    "Review Overdue": 30,
+    "Pending Verification": 30
+  },
+  "action_status": {
+    "Overdue": 38,
+    "Open": 18,
+    "Closed": 15
+  },
+  "products_requiring_review": 8,
+  "closed_after_cutoff": 7,
+  "components_requiring_review": 134,
+  "flagged_no_action": 49,
+  "shared_components": 88
+}

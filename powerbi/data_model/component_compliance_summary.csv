@@ -1,0 +1,151 @@
+component_id,component_name,component_category,supplier_id,material_category,component_criticality,lifecycle_status,supplier_name,country,component_screening_status,risk_priority,products_used_in,document_gaps,open_actions,overdue_actions,review_readiness,assessment_pairs,insufficient_pairs
+CMP-0001,Printed Circuit Board variant 01,Printed Circuit Board,SUP-023,Ceramic,High,Active,Solar Systems (simulated),Poland,Insufficient Evidence,High,2,0,1,1,Review Required,20,1
+CMP-0002,Semiconductor variant 01,Semiconductor,SUP-021,Glass,High,Active,Omega Electronics (simulated),Singapore,Pass Screening,Medium,0,1,0,0,Review Required,20,0
+CMP-0003,Connector variant 01,Connector,SUP-024,Composite,Medium,New Product Introduction,Circuit Technologies (simulated),Czech Republic,Insufficient Evidence,Medium,1,0,0,0,Review Required,20,1
+CMP-0004,Cable Assembly variant 01,Cable Assembly,SUP-014,Composite,Medium,Active,Vector Technologies (simulated),China,Potential Non-Compliance,Critical,3,0,1,1,Review Required,20,1
+CMP-0005,Power Supply Unit variant 01,Power Supply Unit,SUP-005,Composite,Medium,New Product Introduction,Delta Industries (simulated),India,Insufficient Evidence,Medium,0,0,0,0,Review Required,20,1
+CMP-0006,Capacitor variant 01,Capacitor,SUP-004,Plastic / Polymer,Medium,Mature,Quantum Technologies (simulated),Vietnam,Insufficient Evidence,Medium,3,0,0,0,Review Required,20,1
+CMP-0007,Resistor variant 01,Resistor,SUP-014,Composite,High,Active,Vector Technologies (simulated),China,Potential Non-Compliance,Critical,1,1,1,0,Review Required,20,3
+CMP-0008,Inductor variant 01,Inductor,SUP-015,Composite,High,Active,Nexus Industries (simulated),Malaysia,Insufficient Evidence,High,2,0,0,0,Review Required,20,2
+CMP-0009,Fan / Thermal variant 01,Fan / Thermal,SUP-001,Electronic Assembly,Medium,New Product Introduction,Nova Electronics (simulated),Taiwan,Insufficient Evidence,Medium,0,1,0,0,Review Required,20,1
+CMP-0010,Enclosure variant 01,Enclosure,SUP-018,Ceramic,Low,Active,Echo Systems (simulated),South Korea,Insufficient Evidence,High,2,1,1,1,Review Required,20,3
+CMP-0011,Storage Device variant 01,Storage Device,SUP-010,Glass,High,Active,Pioneer Industries (simulated),Mexico,Pass Screening,Medium,1,1,0,0,Review Required,20,0
+CMP-0012,Display Module variant 01,Display Module,SUP-024,Electronic Assembly,High,Active,Circuit Technologies (simulated),Czech Republic,Insufficient Evidence,High,0,0,0,0,Review Required,20,4
+CMP-0013,Power Module variant 01,Power Module,SUP-006,Composite,Low,Mature,Orion Electronics (simulated),South Korea,Insufficient Evidence,High,2,1,1,1,Review Required,20,2
+CMP-0014,Switch variant 01,Switch,SUP-010,Electronic Assembly,Medium,Active,Pioneer Industries (simulated),Mexico,Insufficient Evidence,Medium,2,1,0,0,Review Required,20,3
+CMP-0015,Transformer variant 01,Transformer,SUP-012,Plastic / Polymer,Medium,Mature,Cobalt Components (simulated),Czech Republic,Pass Screening,Low,0,0,0,0,Screening & Records Ready,20,0
+CMP-0016,Printed Circuit Board variant 02,Printed Circuit Board,SUP-017,Metal,Medium,Active,Axis Components (simulated),India,Insufficient Evidence,High,1,1,1,1,Review Required,20,2
+CMP-0017,Semiconductor variant 02,Semiconductor,SUP-004,Ceramic,Low,Mature,Quantum Technologies (simulated),Vietnam,Insufficient Evidence,Medium,2,0,0,0,Review Required,20,2
+CMP-0018,Connector variant 02,Connector,SUP-010,Plastic / Polymer,High,Mature,Pioneer Industries (simulated),Mexico,Insufficient Evidence,High,4,1,0,0,Review Required,20,1
+CMP-0019,Cable Assembly variant 02,Cable Assembly,SUP-003,Metal,Medium,Mature,Vertex Systems (simulated),Malaysia,Insufficient Evidence,Medium,3,0,0,0,Review Required,20,2
+CMP-0020,Power Supply Unit variant 02,Power Supply Unit,SUP-025,Composite,Low,Active,Metro Industries (simulated),Taiwan,Insufficient Evidence,Medium,1,0,0,0,Review Required,20,1
+CMP-0021,Capacitor variant 02,Capacitor,SUP-016,Composite,High,Active,Prime Electronics (simulated),Vietnam,Insufficient Evidence,High,1,0,0,0,Review Required,20,1
+CMP-0022,Resistor variant 02,Resistor,SUP-020,Glass,Low,Mature,Titan Industries (simulated),Thailand,Potential Non-Compliance,High,1,0,1,1,Review Required,20,0
+CMP-0023,Inductor variant 02,Inductor,SUP-025,Electronic Assembly,Medium,New Product Introduction,Metro Industries (simulated),Taiwan,Insufficient Evidence,Medium,2,0,0,0,Review Required,20,1
+CMP-0024,Fan / Thermal variant 02,Fan / Thermal,SUP-013,Electronic Assembly,Medium,Active,Lumen Systems (simulated),Taiwan,Insufficient Evidence,High,1,0,1,1,Review Required,20,2
+CMP-0025,Enclosure variant 02,Enclosure,SUP-017,Glass,High,Active,Axis Components (simulated),India,Insufficient Evidence,High,2,0,1,1,Review Required,20,1
+CMP-0026,Storage Device variant 02,Storage Device,SUP-011,Metal,Medium,Active,Summit Electronics (simulated),Poland,Pass Screening,Low,1,0,0,0,Screening & Records Ready,20,0
+CMP-0027,Display Module variant 02,Display Module,SUP-008,Metal,High,New Product Introduction,Zenith Systems (simulated),Thailand,Pass Screening,Medium,1,1,0,0,Review Required,20,0
+CMP-0028,Power Module variant 02,Power Module,SUP-008,Metal,Low,Mature,Zenith Systems (simulated),Thailand,Pass Screening,Low,3,0,0,0,Screening & Records Ready,20,0
+CMP-0029,Switch variant 02,Switch,SUP-003,Composite,High,New Product Introduction,Vertex Systems (simulated),Malaysia,Insufficient Evidence,High,1,0,1,1,Review Required,20,2
+CMP-0030,Transformer variant 02,Transformer,SUP-007,Composite,High,Mature,Helix Components (simulated),Japan,Insufficient Evidence,High,4,1,1,1,Review Required,20,2
+CMP-0031,Printed Circuit Board variant 03,Printed Circuit Board,SUP-019,Composite,Medium,Mature,Fusion Technologies (simulated),Japan,Pass Screening,Medium,3,1,0,0,Review Required,20,0
+CMP-0032,Semiconductor variant 03,Semiconductor,SUP-014,Plastic / Polymer,High,New Product Introduction,Vector Technologies (simulated),China,Insufficient Evidence,High,2,0,0,0,Review Required,20,2
+CMP-0033,Connector variant 03,Connector,SUP-012,Glass,Medium,Mature,Cobalt Components (simulated),Czech Republic,Exemption Review Required,High,2,1,0,0,Review Required,20,0
+CMP-0034,Cable Assembly variant 03,Cable Assembly,SUP-002,Electronic Assembly,Medium,New Product Introduction,Apex Components (simulated),China,Potential Non-Compliance,High,0,0,1,1,Review Required,20,4
+CMP-0035,Power Supply Unit variant 03,Power Supply Unit,SUP-002,Glass,Medium,Mature,Apex Components (simulated),China,Potential Non-Compliance,High,2,0,1,1,Review Required,20,2
+CMP-0036,Capacitor variant 03,Capacitor,SUP-004,Plastic / Polymer,High,Active,Quantum Technologies (simulated),Vietnam,Pass Screening,Low,1,0,0,0,Screening & Records Ready,20,0
+CMP-0037,Resistor variant 03,Resistor,SUP-005,Glass,High,Active,Delta Industries (simulated),India,Insufficient Evidence,High,3,0,0,0,Review Required,20,1
+CMP-0038,Inductor variant 03,Inductor,SUP-003,Glass,Low,Mature,Vertex Systems (simulated),Malaysia,Pass Screening,Low,2,0,0,0,Screening & Records Ready,20,0
+CMP-0039,Fan / Thermal variant 03,Fan / Thermal,SUP-004,Metal,Medium,Active,Quantum Technologies (simulated),Vietnam,Insufficient Evidence,Medium,4,0,0,0,Review Required,20,1
+CMP-0040,Enclosure variant 03,Enclosure,SUP-001,Metal,Low,Mature,Nova Electronics (simulated),Taiwan,Insufficient Evidence,High,2,2,1,1,Review Required,20,2
+CMP-0041,Storage Device variant 03,Storage Device,SUP-006,Glass,Medium,Active,Orion Electronics (simulated),South Korea,Pass Screening,Medium,0,1,0,0,Review Required,20,0
+CMP-0042,Display Module variant 03,Display Module,SUP-013,Metal,High,Active,Lumen Systems (simulated),Taiwan,Pass Screening,Medium,4,1,0,0,Review Required,20,0
+CMP-0043,Power Module variant 03,Power Module,SUP-013,Ceramic,Low,Mature,Lumen Systems (simulated),Taiwan,Insufficient Evidence,Medium,2,0,0,0,Review Required,20,2
+CMP-0044,Switch variant 03,Switch,SUP-010,Glass,Medium,New Product Introduction,Pioneer Industries (simulated),Mexico,Pass Screening,Low,1,0,0,0,Screening & Records Ready,20,0
+CMP-0045,Transformer variant 03,Transformer,SUP-018,Electronic Assembly,Medium,Active,Echo Systems (simulated),South Korea,Potential Non-Compliance,High,0,0,0,0,Review Required,20,0
+CMP-0046,Printed Circuit Board variant 04,Printed Circuit Board,SUP-010,Plastic / Polymer,Low,Active,Pioneer Industries (simulated),Mexico,Potential Non-Compliance,High,2,1,0,0,Review Required,20,2
+CMP-0047,Semiconductor variant 04,Semiconductor,SUP-018,Metal,Medium,Active,Echo Systems (simulated),South Korea,Pass Screening,Low,0,0,0,0,Screening & Records Ready,20,0
+CMP-0048,Connector variant 04,Connector,SUP-019,Glass,Medium,Mature,Fusion Technologies (simulated),Japan,Insufficient Evidence,Medium,2,1,0,0,Review Required,20,2
+CMP-0049,Cable Assembly variant 04,Cable Assembly,SUP-006,Metal,Low,Active,Orion Electronics (simulated),South Korea,Insufficient Evidence,Medium,3,1,0,0,Review Required,20,2
+CMP-0050,Power Supply Unit variant 04,Power Supply Unit,SUP-006,Metal,Medium,New Product Introduction,Orion Electronics (simulated),South Korea,Insufficient Evidence,Medium,2,0,1,0,Review Required,20,4
+CMP-0051,Capacitor variant 04,Capacitor,SUP-008,Glass,High,Mature,Zenith Systems (simulated),Thailand,Insufficient Evidence,High,2,0,1,0,Review Required,20,2
+CMP-0052,Resistor variant 04,Resistor,SUP-008,Composite,Medium,Active,Zenith Systems (simulated),Thailand,Insufficient Evidence,Medium,0,0,0,0,Review Required,20,1
+CMP-0053,Inductor variant 04,Inductor,SUP-014,Electronic Assembly,Medium,Active,Vector Technologies (simulated),China,Potential Non-Compliance,High,0,2,0,0,Review Required,20,2
+CMP-0054,Fan / Thermal variant 04,Fan / Thermal,SUP-009,Plastic / Polymer,Medium,Active,Atlas Technologies (simulated),Singapore,Pass Screening,Medium,0,1,0,0,Review Required,20,0
+CMP-0055,Enclosure variant 04,Enclosure,SUP-009,Glass,High,New Product Introduction,Atlas Technologies (simulated),Singapore,Insufficient Evidence,High,0,1,0,0,Review Required,20,1
+CMP-0056,Storage Device variant 04,Storage Device,SUP-015,Ceramic,Low,Mature,Nexus Industries (simulated),Malaysia,Pass Screening,Low,2,0,0,0,Screening & Records Ready,20,0
+CMP-0057,Display Module variant 04,Display Module,SUP-001,Glass,Medium,Active,Nova Electronics (simulated),Taiwan,Pass Screening,Medium,1,1,0,0,Review Required,20,0
+CMP-0058,Power Module variant 04,Power Module,SUP-004,Metal,Medium,Active,Quantum Technologies (simulated),Vietnam,Insufficient Evidence,Medium,3,0,1,0,Review Required,20,3
+CMP-0059,Switch variant 04,Switch,SUP-005,Ceramic,Low,Mature,Delta Industries (simulated),India,Insufficient Evidence,Medium,3,1,1,0,Review Required,20,1
+CMP-0060,Transformer variant 04,Transformer,SUP-012,Ceramic,High,Mature,Cobalt Components (simulated),Czech Republic,Insufficient Evidence,High,2,1,0,0,Review Required,20,2
+CMP-0061,Printed Circuit Board variant 05,Printed Circuit Board,SUP-023,Ceramic,Medium,End of Life,Solar Systems (simulated),Poland,Insufficient Evidence,Medium,2,1,0,0,Review Required,20,1
+CMP-0062,Semiconductor variant 05,Semiconductor,SUP-021,Composite,High,Mature,Omega Electronics (simulated),Singapore,Insufficient Evidence,High,1,0,0,0,Review Required,20,1
+CMP-0063,Connector variant 05,Connector,SUP-010,Electronic Assembly,High,Mature,Pioneer Industries (simulated),Mexico,Insufficient Evidence,High,2,0,0,0,Review Required,20,1
+CMP-0064,Cable Assembly variant 05,Cable Assembly,SUP-009,Metal,Low,New Product Introduction,Atlas Technologies (simulated),Singapore,Insufficient Evidence,High,3,0,1,1,Review Required,20,2
+CMP-0065,Power Supply Unit variant 05,Power Supply Unit,SUP-005,Ceramic,High,Active,Delta Industries (simulated),India,Insufficient Evidence,High,4,1,0,0,Review Required,20,1
+CMP-0066,Capacitor variant 05,Capacitor,SUP-011,Plastic / Polymer,Medium,Mature,Summit Electronics (simulated),Poland,Potential Non-Compliance,High,0,0,1,0,Review Required,20,2
+CMP-0067,Resistor variant 05,Resistor,SUP-017,Glass,High,Mature,Axis Components (simulated),India,Insufficient Evidence,High,0,0,0,0,Review Required,20,1
+CMP-0068,Inductor variant 05,Inductor,SUP-002,Metal,Medium,Mature,Apex Components (simulated),China,Insufficient Evidence,Medium,3,1,0,0,Review Required,20,3
+CMP-0069,Fan / Thermal variant 05,Fan / Thermal,SUP-002,Metal,Medium,Active,Apex Components (simulated),China,Potential Non-Compliance,Critical,3,1,1,1,Review Required,20,3
+CMP-0070,Enclosure variant 05,Enclosure,SUP-009,Plastic / Polymer,Medium,Active,Atlas Technologies (simulated),Singapore,Insufficient Evidence,Medium,3,1,0,0,Review Required,20,1
+CMP-0071,Storage Device variant 05,Storage Device,SUP-014,Composite,High,Active,Vector Technologies (simulated),China,Exemption Review Required,High,3,1,0,0,Review Required,20,2
+CMP-0072,Display Module variant 05,Display Module,SUP-023,Plastic / Polymer,Medium,Mature,Solar Systems (simulated),Poland,Insufficient Evidence,High,1,0,1,1,Review Required,20,2
+CMP-0073,Power Module variant 05,Power Module,SUP-019,Composite,High,Active,Fusion Technologies (simulated),Japan,Insufficient Evidence,High,3,0,0,0,Review Required,20,1
+CMP-0074,Switch variant 05,Switch,SUP-010,Ceramic,Low,Mature,Pioneer Industries (simulated),Mexico,Insufficient Evidence,High,5,1,1,1,Review Required,20,2
+CMP-0075,Transformer variant 05,Transformer,SUP-002,Ceramic,High,Active,Apex Components (simulated),China,Potential Non-Compliance,Critical,0,0,1,1,Review Required,20,4
+CMP-0076,Printed Circuit Board variant 06,Printed Circuit Board,SUP-004,Ceramic,Low,Mature,Quantum Technologies (simulated),Vietnam,Insufficient Evidence,Medium,2,0,0,0,Review Required,20,3
+CMP-0077,Semiconductor variant 06,Semiconductor,SUP-014,Composite,Medium,Mature,Vector Technologies (simulated),China,Potential Non-Compliance,Critical,5,1,1,1,Review Required,20,3
+CMP-0078,Connector variant 06,Connector,SUP-008,Plastic / Polymer,Low,Mature,Zenith Systems (simulated),Thailand,Insufficient Evidence,Medium,3,0,0,0,Review Required,20,2
+CMP-0079,Cable Assembly variant 06,Cable Assembly,SUP-014,Metal,High,Mature,Vector Technologies (simulated),China,Insufficient Evidence,High,4,0,0,0,Review Required,20,3
+CMP-0080,Power Supply Unit variant 06,Power Supply Unit,SUP-014,Electronic Assembly,Low,Mature,Vector Technologies (simulated),China,Potential Non-Compliance,Critical,3,1,1,1,Review Required,20,3
+CMP-0081,Capacitor variant 06,Capacitor,SUP-009,Plastic / Polymer,Low,Active,Atlas Technologies (simulated),Singapore,Exemption Review Required,High,3,0,0,0,Review Required,20,1
+CMP-0082,Resistor variant 06,Resistor,SUP-002,Glass,High,Mature,Apex Components (simulated),China,Potential Non-Compliance,Critical,2,1,0,0,Review Required,20,1
+CMP-0083,Inductor variant 06,Inductor,SUP-015,Ceramic,Medium,Mature,Nexus Industries (simulated),Malaysia,Insufficient Evidence,Medium,2,1,0,0,Review Required,20,2
+CMP-0084,Fan / Thermal variant 06,Fan / Thermal,SUP-008,Plastic / Polymer,High,Active,Zenith Systems (simulated),Thailand,Pass Screening,Medium,0,1,0,0,Review Required,20,0
+CMP-0085,Enclosure variant 06,Enclosure,SUP-011,Ceramic,Low,End of Life,Summit Electronics (simulated),Poland,Insufficient Evidence,High,4,0,1,1,Review Required,20,3
+CMP-0086,Storage Device variant 06,Storage Device,SUP-009,Ceramic,Medium,Active,Atlas Technologies (simulated),Singapore,Potential Non-Compliance,High,2,0,1,1,Review Required,20,0
+CMP-0087,Display Module variant 06,Display Module,SUP-018,Ceramic,Low,Active,Echo Systems (simulated),South Korea,Insufficient Evidence,Medium,2,1,0,0,Review Required,20,1
+CMP-0088,Power Module variant 06,Power Module,SUP-009,Plastic / Polymer,Medium,End of Life,Atlas Technologies (simulated),Singapore,Insufficient Evidence,High,3,0,1,1,Review Required,20,1
+CMP-0089,Switch variant 06,Switch,SUP-002,Metal,Medium,Active,Apex Components (simulated),China,Potential Non-Compliance,Critical,3,1,1,0,Review Required,20,1
+CMP-0090,Transformer variant 06,Transformer,SUP-011,Glass,Medium,Active,Summit Electronics (simulated),Poland,Insufficient Evidence,Medium,1,0,0,0,Review Required,20,2
+CMP-0091,Printed Circuit Board variant 07,Printed Circuit Board,SUP-013,Composite,High,Active,Lumen Systems (simulated),Taiwan,Insufficient Evidence,High,2,1,1,1,Review Required,20,2
+CMP-0092,Semiconductor variant 07,Semiconductor,SUP-014,Metal,Medium,Mature,Vector Technologies (simulated),China,Insufficient Evidence,High,1,2,1,1,Review Required,20,4
+CMP-0093,Connector variant 07,Connector,SUP-022,Electronic Assembly,Low,New Product Introduction,Ridge Components (simulated),Mexico,Insufficient Evidence,High,4,0,1,1,Review Required,20,1
+CMP-0094,Cable Assembly variant 07,Cable Assembly,SUP-007,Ceramic,Medium,Mature,Helix Components (simulated),Japan,Insufficient Evidence,High,0,0,1,1,Review Required,20,2
+CMP-0095,Power Supply Unit variant 07,Power Supply Unit,SUP-011,Composite,Medium,Mature,Summit Electronics (simulated),Poland,Insufficient Evidence,Medium,3,0,1,0,Review Required,20,4
+CMP-0096,Capacitor variant 07,Capacitor,SUP-024,Ceramic,Medium,New Product Introduction,Circuit Technologies (simulated),Czech Republic,Pass Screening,Medium,0,1,0,0,Review Required,20,0
+CMP-0097,Resistor variant 07,Resistor,SUP-011,Glass,Medium,Active,Summit Electronics (simulated),Poland,Pass Screening,Low,4,0,0,0,Screening & Records Ready,20,0
+CMP-0098,Inductor variant 07,Inductor,SUP-007,Glass,Medium,Active,Helix Components (simulated),Japan,Insufficient Evidence,Medium,5,1,0,0,Review Required,20,2
+CMP-0099,Fan / Thermal variant 07,Fan / Thermal,SUP-024,Plastic / Polymer,Medium,Active,Circuit Technologies (simulated),Czech Republic,Insufficient Evidence,Medium,2,2,1,0,Review Required,20,1
+CMP-0100,Enclosure variant 07,Enclosure,SUP-018,Metal,Medium,Active,Echo Systems (simulated),South Korea,Insufficient Evidence,Medium,0,1,1,0,Review Required,20,3
+CMP-0101,Storage Device variant 07,Storage Device,SUP-019,Composite,Medium,Active,Fusion Technologies (simulated),Japan,Insufficient Evidence,Medium,0,0,0,0,Review Required,20,1
+CMP-0102,Display Module variant 07,Display Module,SUP-015,Electronic Assembly,High,Active,Nexus Industries (simulated),Malaysia,Insufficient Evidence,High,2,0,0,0,Review Required,20,1
+CMP-0103,Power Module variant 07,Power Module,SUP-024,Plastic / Polymer,Medium,Active,Circuit Technologies (simulated),Czech Republic,Insufficient Evidence,High,2,1,1,1,Review Required,20,2
+CMP-0104,Switch variant 07,Switch,SUP-022,Electronic Assembly,Medium,Active,Ridge Components (simulated),Mexico,Insufficient Evidence,Medium,3,1,1,0,Review Required,20,2
+CMP-0105,Transformer variant 07,Transformer,SUP-025,Plastic / Polymer,Medium,Active,Metro Industries (simulated),Taiwan,Pass Screening,Low,0,0,0,0,Screening & Records Ready,20,0
+CMP-0106,Printed Circuit Board variant 08,Printed Circuit Board,SUP-007,Plastic / Polymer,High,Active,Helix Components (simulated),Japan,Insufficient Evidence,High,1,0,1,1,Review Required,20,2
+CMP-0107,Semiconductor variant 08,Semiconductor,SUP-016,Composite,Low,Active,Prime Electronics (simulated),Vietnam,Insufficient Evidence,Medium,2,0,0,0,Review Required,20,2
+CMP-0108,Connector variant 08,Connector,SUP-014,Electronic Assembly,Medium,New Product Introduction,Vector Technologies (simulated),China,Insufficient Evidence,Medium,2,1,1,0,Review Required,20,3
+CMP-0109,Cable Assembly variant 08,Cable Assembly,SUP-013,Glass,Medium,Active,Lumen Systems (simulated),Taiwan,Insufficient Evidence,Medium,3,1,0,0,Review Required,20,1
+CMP-0110,Power Supply Unit variant 08,Power Supply Unit,SUP-023,Metal,Low,Mature,Solar Systems (simulated),Poland,Insufficient Evidence,Medium,1,1,1,0,Review Required,20,4
+CMP-0111,Capacitor variant 08,Capacitor,SUP-004,Glass,High,Mature,Quantum Technologies (simulated),Vietnam,Insufficient Evidence,High,1,0,0,0,Review Required,20,1
+CMP-0112,Resistor variant 08,Resistor,SUP-023,Composite,Medium,Active,Solar Systems (simulated),Poland,Insufficient Evidence,Medium,3,1,0,0,Review Required,20,1
+CMP-0113,Inductor variant 08,Inductor,SUP-004,Glass,High,Active,Quantum Technologies (simulated),Vietnam,Insufficient Evidence,High,2,0,0,0,Review Required,20,1
+CMP-0114,Fan / Thermal variant 08,Fan / Thermal,SUP-017,Composite,Medium,End of Life,Axis Components (simulated),India,Pass Screening,Medium,4,1,0,0,Review Required,20,0
+CMP-0115,Enclosure variant 08,Enclosure,SUP-015,Composite,Low,Mature,Nexus Industries (simulated),Malaysia,Pass Screening,Low,1,0,0,0,Screening & Records Ready,20,0
+CMP-0116,Storage Device variant 08,Storage Device,SUP-014,Composite,Medium,Active,Vector Technologies (simulated),China,Potential Non-Compliance,High,2,1,0,0,Review Required,20,4
+CMP-0117,Display Module variant 08,Display Module,SUP-016,Glass,High,Active,Prime Electronics (simulated),Vietnam,Insufficient Evidence,High,4,1,0,0,Review Required,20,1
+CMP-0118,Power Module variant 08,Power Module,SUP-021,Ceramic,Low,Active,Omega Electronics (simulated),Singapore,Exemption Review Required,High,1,1,0,0,Review Required,20,1
+CMP-0119,Switch variant 08,Switch,SUP-021,Plastic / Polymer,High,Active,Omega Electronics (simulated),Singapore,Potential Non-Compliance,Critical,1,0,1,1,Review Required,20,4
+CMP-0120,Transformer variant 08,Transformer,SUP-010,Plastic / Polymer,High,Active,Pioneer Industries (simulated),Mexico,Insufficient Evidence,High,3,0,0,0,Review Required,20,1
+CMP-0121,Printed Circuit Board variant 09,Printed Circuit Board,SUP-018,Metal,High,Active,Echo Systems (simulated),South Korea,Insufficient Evidence,High,1,1,0,0,Review Required,20,2
+CMP-0122,Semiconductor variant 09,Semiconductor,SUP-023,Plastic / Polymer,Medium,Active,Solar Systems (simulated),Poland,Insufficient Evidence,High,1,0,1,1,Review Required,20,2
+CMP-0123,Connector variant 09,Connector,SUP-014,Ceramic,Medium,Active,Vector Technologies (simulated),China,Potential Non-Compliance,High,1,0,0,0,Review Required,20,2
+CMP-0124,Cable Assembly variant 09,Cable Assembly,SUP-007,Glass,Medium,New Product Introduction,Helix Components (simulated),Japan,Insufficient Evidence,High,3,1,1,1,Review Required,20,3
+CMP-0125,Power Supply Unit variant 09,Power Supply Unit,SUP-023,Metal,Low,New Product Introduction,Solar Systems (simulated),Poland,Insufficient Evidence,Medium,1,1,0,0,Review Required,20,1
+CMP-0126,Capacitor variant 09,Capacitor,SUP-013,Glass,High,Active,Lumen Systems (simulated),Taiwan,Insufficient Evidence,High,3,0,0,0,Review Required,20,1
+CMP-0127,Resistor variant 09,Resistor,SUP-025,Glass,Low,End of Life,Metro Industries (simulated),Taiwan,Pass Screening,Medium,2,2,0,0,Review Required,20,0
+CMP-0128,Inductor variant 09,Inductor,SUP-014,Composite,Medium,Active,Vector Technologies (simulated),China,Exemption Review Required,High,2,1,1,0,Review Required,20,1
+CMP-0129,Fan / Thermal variant 09,Fan / Thermal,SUP-020,Plastic / Polymer,Medium,Active,Titan Industries (simulated),Thailand,Potential Non-Compliance,High,1,1,1,1,Review Required,20,2
+CMP-0130,Enclosure variant 09,Enclosure,SUP-016,Metal,Medium,New Product Introduction,Prime Electronics (simulated),Vietnam,Pass Screening,Low,2,0,0,0,Screening & Records Ready,20,0
+CMP-0131,Storage Device variant 09,Storage Device,SUP-013,Electronic Assembly,High,Active,Lumen Systems (simulated),Taiwan,Insufficient Evidence,High,2,1,0,0,Review Required,20,2
+CMP-0132,Display Module variant 09,Display Module,SUP-005,Composite,Medium,Mature,Delta Industries (simulated),India,Pass Screening,Medium,3,1,0,0,Review Required,20,0
+CMP-0133,Power Module variant 09,Power Module,SUP-019,Composite,Medium,Active,Fusion Technologies (simulated),Japan,Insufficient Evidence,Medium,2,0,0,0,Review Required,20,1
+CMP-0134,Switch variant 09,Switch,SUP-014,Plastic / Polymer,Low,Active,Vector Technologies (simulated),China,Insufficient Evidence,Medium,2,0,1,0,Review Required,20,3
+CMP-0135,Transformer variant 09,Transformer,SUP-009,Glass,Medium,Active,Atlas Technologies (simulated),Singapore,Insufficient Evidence,High,0,1,1,1,Review Required,20,2
+CMP-0136,Printed Circuit Board variant 10,Printed Circuit Board,SUP-011,Glass,High,End of Life,Summit Electronics (simulated),Poland,Insufficient Evidence,High,2,0,0,0,Review Required,20,2
+CMP-0137,Semiconductor variant 10,Semiconductor,SUP-014,Ceramic,Low,Active,Vector Technologies (simulated),China,Exemption Review Required,High,1,1,1,0,Review Required,20,2
+CMP-0138,Connector variant 10,Connector,SUP-024,Composite,High,End of Life,Circuit Technologies (simulated),Czech Republic,Potential Non-Compliance,Critical,1,2,1,0,Review Required,20,3
+CMP-0139,Cable Assembly variant 10,Cable Assembly,SUP-008,Electronic Assembly,High,End of Life,Zenith Systems (simulated),Thailand,Insufficient Evidence,High,2,2,0,0,Review Required,20,3
+CMP-0140,Power Supply Unit variant 10,Power Supply Unit,SUP-002,Metal,Low,Active,Apex Components (simulated),China,Insufficient Evidence,High,1,1,1,1,Review Required,20,3
+CMP-0141,Capacitor variant 10,Capacitor,SUP-001,Composite,High,Active,Nova Electronics (simulated),Taiwan,Pass Screening,Medium,2,1,0,0,Review Required,20,0
+CMP-0142,Resistor variant 10,Resistor,SUP-022,Metal,Medium,Active,Ridge Components (simulated),Mexico,Pass Screening,Low,3,0,0,0,Screening & Records Ready,20,0
+CMP-0143,Inductor variant 10,Inductor,SUP-023,Ceramic,Low,Active,Solar Systems (simulated),Poland,Insufficient Evidence,High,0,1,1,1,Review Required,20,3
+CMP-0144,Fan / Thermal variant 10,Fan / Thermal,SUP-020,Electronic Assembly,Medium,Mature,Titan Industries (simulated),Thailand,Pass Screening,Low,1,0,0,0,Screening & Records Ready,20,0
+CMP-0145,Enclosure variant 10,Enclosure,SUP-006,Ceramic,High,Active,Orion Electronics (simulated),South Korea,Potential Non-Compliance,Critical,1,1,1,1,Review Required,20,1
+CMP-0146,Storage Device variant 10,Storage Device,SUP-010,Composite,Medium,End of Life,Pioneer Industries (simulated),Mexico,Potential Non-Compliance,High,0,1,1,1,Review Required,20,1
+CMP-0147,Display Module variant 10,Display Module,SUP-013,Electronic Assembly,High,Active,Lumen Systems (simulated),Taiwan,Pass Screening,Low,3,0,0,0,Screening & Records Ready,20,0
+CMP-0148,Power Module variant 10,Power Module,SUP-021,Plastic / Polymer,High,Mature,Omega Electronics (simulated),Singapore,Potential Non-Compliance,Critical,1,1,1,0,Review Required,20,2
+CMP-0149,Switch variant 10,Switch,SUP-022,Composite,Low,Mature,Ridge Components (simulated),Mexico,Pass Screening,Low,1,0,0,0,Screening & Records Ready,20,0
+CMP-0150,Transformer variant 10,Transformer,SUP-019,Metal,Medium,Active,Fusion Technologies (simulated),Japan,Insufficient Evidence,Medium,1,0,0,0,Review Required,20,1
